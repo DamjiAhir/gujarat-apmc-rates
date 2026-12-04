@@ -1,0 +1,193 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+import {
+  isValidRate20Kg,
+  mergeAndBuildPayload,
+  normalizeDateDDMMYYYY,
+  quintalTo20Kg,
+  resolveCropKey,
+  resolveDistrictGu,
+  resolveYard,
+} from '../lib/normalize.mjs';
+import { decodeKanonNumber, resolveKanonCommodity } from '../parsers/amreli.mjs';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+
+const categoriesConfig = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/categories.json'), 'utf8'));
+const cropAliases = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/cropAliases.json'), 'utf8'));
+const districtsGu = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/districtsGu.json'), 'utf8'));
+const yardsGu = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/yardsGu.json'), 'utf8'));
+const yardPriority = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/yardPriority.json'), 'utf8'));
+
+test('converts quintal prices to 20 kg Mann and validates price bounds', () => {
+  assert.equal(quintalTo20Kg('25000'), 5000);
+  assert.equal(quintalTo20Kg('1500'), 300);
+  assert.equal(quintalTo20Kg('0'), 0);
+
+  assert.equal(isValidRate20Kg(4500, 5200), true);
+  assert.equal(isValidRate20Kg(0, 500), false);
+  assert.equal(isValidRate20Kg(5200, 4500), false);
+  assert.equal(isValidRate20Kg(1000, 200000), false);
+});
+
+test('normalizes Gujarat districts including Agmarknet typos and yard names strictly to Gujarati', () => {
+  const unmapped = { districts: new Set(), yards: new Set() };
+  assert.equal(resolveDistrictGu('Banaskanth', districtsGu, unmapped), 'બનાસકાંઠા');
+  assert.equal(resolveDistrictGu('Sabarkanth', districtsGu, unmapped), 'સાબરકાંઠા');
+  assert.equal(resolveDistrictGu('Dohad', districtsGu, unmapped), 'દાહોદ');
+  assert.equal(resolveDistrictGu('Kachchh', districtsGu, unmapped), 'કચ્છ');
+
+  assert.deepEqual(resolveYard('Jamnagar', yardsGu, unmapped), {
+    yard_id: 'jamnagar',
+    yard_gu: 'જામનગર APMC',
+  });
+  assert.deepEqual(resolveYard('Rajkot(Gondal)', yardsGu, unmapped), {
+    yard_id: 'gondal',
+    yard_gu: 'ગોંડલ APMC',
+  });
+  assert.deepEqual(resolveYard('Ahmedabad(Chimanbhai Patal Market Vasana)', yardsGu, unmapped), {
+    yard_id: 'ahmedabad',
+    yard_gu: 'અમદાવાદ APMC',
+  });
+  assert.equal(unmapped.districts.size, 0);
+  assert.equal(unmapped.yards.size, 0);
+});
+
+test('decodes Amreli Kanon legacy Gujarati digits and crop codes accurately', () => {
+  assert.equal(decodeKanonNumber('!#__'), 1300);
+  assert.equal(decodeKanonNumber('!5$_'), 1540);
+  assert.equal(decodeKanonNumber('!)(5'), 1985);
+  assert.equal(decodeKanonNumber('Z5__'), 2500);
+  assert.equal(decodeKanonNumber('$!*_'), 4170);
+
+  assert.equal(resolveKanonCommodity('S5F;'), 'cotton');
+  assert.equal(resolveKanonCommodity('T, SF/F'), 'black_sesame');
+  assert.equal(resolveKanonCommodity('3p ,MSJG'), 'wheat');
+  assert.equal(resolveKanonCommodity('lX\\UNF6F OF0F'), 'peanut_kernels');
+});
+
+test('resolves English and Gujarati commodity aliases cleanly', () => {
+  assert.equal(resolveCropKey('Cummin Seed(Jeera)', cropAliases, categoriesConfig.cropCatalog), 'jeera');
+  assert.equal(resolveCropKey('કપાસ બી.ટી.', cropAliases, categoriesConfig.cropCatalog), 'cotton');
+  assert.equal(resolveCropKey('મગફળી જીણી', cropAliases, categoriesConfig.cropCatalog), 'groundnut');
+  assert.equal(resolveCropKey('POTATO PANJAB', cropAliases, categoriesConfig.cropCatalog), 'potato');
+  assert.equal(resolveCropKey('ગવાર શીંગ', cropAliases, categoriesConfig.cropCatalog), 'cluster_beans');
+});
+
+test('normalizes mixed date formats to DD/MM/YYYY', () => {
+  assert.equal(normalizeDateDDMMYYYY('2026-12-04', '01/01/2026'), '04/12/2026');
+  assert.equal(normalizeDateDDMMYYYY('04 December, 2026', '01/01/2026'), '04/12/2026');
+  assert.equal(normalizeDateDDMMYYYY('Friday-04-Dec-2026', '01/01/2026'), '04/12/2026');
+});
+
+test('enforces silent big-yard ranking, direct-over-agmarknet tiebreak, >10d pruning, and strict latest_date is_top', () => {
+  const now = new Date('2026-12-04T12:00:00Z');
+  const existingPayload = {
+    schema_version: 1,
+    crops: {
+      jeera: {
+        markets: [
+          // 6 days old with HUGE price: MUST NOT steal is_top from today's 04/12/2026 peak!
+          {
+            yard_id: 'sami',
+            yard_gu: 'સામી APMC',
+            district_gu: 'પાટણ',
+            min_20kg: 4800,
+            max_20kg: 9999,
+            date: '28/11/2026',
+          },
+          // 12 days old: MUST be pruned (> 10 days)
+          {
+            yard_id: 'harij',
+            yard_gu: 'હારીજ APMC',
+            district_gu: 'પાટણ',
+            min_20kg: 4100,
+            max_20kg: 4900,
+            date: '20/11/2026',
+          },
+        ],
+      },
+    },
+  };
+
+  const incomingRecords = [
+    // Agmarknet says Rajkot is 4000-4800 on 04/12/2026
+    {
+      sourceId: 'agmarknet',
+      sourceKind: 'agmarknet',
+      crop_key: 'jeera',
+      yard_id: 'rajkot',
+      yard_gu: 'રાજકોટ APMC',
+      district_gu: 'રાજકોટ',
+      min_20kg: 4000,
+      max_20kg: 4800,
+      date: '04/12/2026',
+    },
+    // Direct Rajkot website says 4501-5061 on same date -> MUST beat Agmarknet!
+    {
+      sourceId: 'rajkotGrain',
+      sourceKind: 'direct',
+      crop_key: 'jeera',
+      yard_id: 'rajkot',
+      yard_gu: 'રાજકોટ APMC',
+      district_gu: 'રાજકોટ',
+      min_20kg: 4501,
+      max_20kg: 5061,
+      date: '04/12/2026',
+    },
+    // Unjha (priority index 3)
+    {
+      sourceId: 'unjha',
+      sourceKind: 'direct',
+      crop_key: 'jeera',
+      yard_id: 'unjha',
+      yard_gu: 'ઊંઝા APMC',
+      district_gu: 'મહેસાણા',
+      min_20kg: 4500,
+      max_20kg: 5200,
+      date: '04/12/2026',
+    },
+    // Non-priority yard Tharad beats everyone on 04/12/2026 -> stays below priority yards, gets is_top=true!
+    {
+      sourceId: 'agmarknet',
+      sourceKind: 'agmarknet',
+      crop_key: 'jeera',
+      yard_id: 'tharad',
+      yard_gu: 'થરાદ APMC',
+      district_gu: 'બનાસકાંઠા',
+      min_20kg: 3502,
+      max_20kg: 5460,
+      date: '04/12/2026',
+    },
+  ];
+
+  const out = mergeAndBuildPayload({
+    existingPayload,
+    incomingRecords,
+    categoriesConfig,
+    yardPriority,
+    now,
+  });
+
+  const jeera = out.crops.jeera;
+  assert.equal(jeera.latest_date, '04/12/2026');
+  // harij (>10 days) must be pruned -> 4 yards remain: rajkot, unjha, tharad, sami
+  assert.deepEqual(
+    jeera.markets.map((m) => m.yard_id),
+    ['rajkot', 'unjha', 'tharad', 'sami']
+  );
+
+  // Direct Rajkot rate won over Agmarknet on date tie
+  assert.equal(jeera.markets[0].min_20kg, 4501);
+  assert.equal(jeera.markets[0].max_20kg, 5061);
+
+  // Strict latest_date is_top: Tharad (04/12/2026 max 5460) gets is_top=true, NOT stale Sami (28/11/2026 max 9999)!
+  assert.equal(jeera.markets.find((m) => m.yard_id === 'tharad')?.is_top, true);
+  assert.equal(jeera.markets.find((m) => m.yard_id === 'sami')?.is_top, false);
+  assert.equal(jeera.markets.filter((m) => m.is_top).length, 1);
+});
