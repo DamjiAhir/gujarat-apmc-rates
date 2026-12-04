@@ -40,6 +40,7 @@ jobs:
       - name: Fetch, normalize, and merge Gujarat APMC rates
         env:
           DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
+          AGMARKNET_BASE_URL: ${{ secrets.AGMARKNET_BASE_URL }}
         run: npm run sync
 
       - name: Send Telegram alert on repeated failures

@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 import {
   classifyFetchError,
+  formatFetchErrorMessage,
   formatIstTimestamp,
   mergeAndBuildPayload,
 } from '../lib/normalize.mjs';
@@ -116,7 +117,7 @@ async function main() {
       nextSourcesHealth[srcId] = {
         status: 'error',
         error_code: errCode,
-        error_message: String(err?.message || err).slice(0, 200),
+        error_message: formatFetchErrorMessage(err),
         rows: 0,
         consecutive_failures: (prev.consecutive_failures || 0) + 1,
         last_ok_iso: prev.last_ok_iso || null,
