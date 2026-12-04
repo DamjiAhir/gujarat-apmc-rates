@@ -1,103 +1,97 @@
 {
-  "last_run_iso": "2026-12-04T16:25:08Z",
-  "last_run_label": "04/12/2026 • 09:55 PM",
+  "last_run_iso": "2026-12-04T16:30:05Z",
+  "last_run_label": "04/12/2026 • 10:00 PM",
   "agmarknet_enabled": true,
   "active_crops": 71,
   "total_crop_yard_rows": 195,
   "payload_bytes": 44389,
   "sources": {
     "agmarknet": {
-      "status": "ok",
-      "rows": 9,
-      "ms": 636,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "network_error",
+      "error_message": "connect ECONNREFUSED 164.100.61.198:443 [ECONNREFUSED]",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_run_iso": "2026-12-04T16:30:05Z"
     },
     "rajkotGrain": {
       "status": "ok",
       "rows": 38,
-      "ms": 609,
+      "ms": 1595,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_ok_iso": "2026-12-04T16:30:05Z",
+      "last_run_iso": "2026-12-04T16:30:05Z"
     },
     "rajkotVeg": {
       "status": "ok",
       "rows": 30,
-      "ms": 669,
+      "ms": 1579,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_ok_iso": "2026-12-04T16:30:05Z",
+      "last_run_iso": "2026-12-04T16:30:05Z"
     },
     "gondal": {
       "status": "ok",
       "rows": 76,
-      "ms": 1144,
+      "ms": 2237,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_ok_iso": "2026-12-04T16:30:05Z",
+      "last_run_iso": "2026-12-04T16:30:05Z"
     },
     "junagadh": {
       "status": "ok",
       "rows": 91,
-      "ms": 725,
+      "ms": 2589,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_ok_iso": "2026-12-04T16:30:05Z",
+      "last_run_iso": "2026-12-04T16:30:05Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 4753,
+      "ms": 1527,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_ok_iso": "2026-12-04T16:30:05Z",
+      "last_run_iso": "2026-12-04T16:30:05Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 413,
+      "ms": 1160,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_ok_iso": "2026-12-04T16:30:05Z",
+      "last_run_iso": "2026-12-04T16:30:05Z"
     },
     "deesa": {
-      "status": "ok",
-      "rows": 32,
-      "ms": 2604,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "fetch failed [UND_ERR_CONNECT_TIMEOUT] Connect Timeout Error (attempted address: apmcdeesa.com:443, timeout: 10000ms)",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_run_iso": "2026-12-04T16:30:05Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 41,
-      "ms": 2420,
+      "ms": 1729,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T16:25:08Z",
-      "last_run_iso": "2026-12-04T16:25:08Z"
+      "last_ok_iso": "2026-12-04T16:30:05Z",
+      "last_run_iso": "2026-12-04T16:30:05Z"
     }
   },
   "unmapped": {
     "districts": [],
-    "yards": [
-      "Devgadhbaria APMC",
-      "Kapadvanj APMC",
-      "Navsari APMC",
-      "Tharad APMC"
-    ],
+    "yards": [],
     "commodities": [
-      "Pegeon Pea(Arhar Fali)",
       "ahmedabad:ADVI",
       "ahmedabad:BHUTTA",
       "ahmedabad:BIT",
@@ -117,10 +111,6 @@
       "ahmedabad:SURAN",
       "ahmedabad:SUVAPALAK",
       "ahmedabad:TANDALJO",
-      "deesa:Bijda",
-      "deesa:Rajka bajari",
-      "deesa:bijda",
-      "deesa:rajka bajari",
       "gondal:આલુચા",
       "gondal:કીવી",
       "gondal:ગલકા",
