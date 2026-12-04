@@ -1,5 +1,6 @@
 import * as cheerio from 'cheerio';
 import {
+  extractVarietyGu,
   normalizeDateDDMMYYYY,
   parseRupeeNumber,
   resolveCropKey,
@@ -30,9 +31,11 @@ export async function fetchJunagadh({ todayStr, cropAliases, cropCatalog, unmapp
     const rawName = cells[0];
     const min20 = parseRupeeNumber(cells[1]);
     const max20 = parseRupeeNumber(cells[2]);
-    if (!rawName || !Number.isFinite(min20) || !Number.isFinite(max20)) return;
+    if (!rawName || !Number.isFinite(min20) || !Number.isFinite(max20) || min20 <= 0 || max20 <= 0) {
+      return;
+    }
 
-    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog);
+    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog, { marketScope: 'any' });
     if (!cropKey) {
       unmappedTracker?.commodities?.add(`junagadh:${rawName}`);
       return;
@@ -42,6 +45,7 @@ export async function fetchJunagadh({ todayStr, cropAliases, cropCatalog, unmapp
       sourceId: 'junagadh',
       sourceKind: 'direct',
       crop_key: cropKey,
+      variety_gu: extractVarietyGu(cropKey, rawName),
       yard_id: 'junagadh',
       yard_gu: 'જૂનાગઢ APMC',
       district_gu: 'જૂનાગઢ',

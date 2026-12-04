@@ -2,6 +2,7 @@ import http from 'node:http';
 import https from 'node:https';
 
 import {
+  extractVarietyGu,
   normalizeDateDDMMYYYY,
   quintalTo20Kg,
   resolveCropKey,
@@ -126,7 +127,7 @@ export async function fetchAgmarknet({
     const json = await fetchPageWithRetry(url);
     const records = Array.isArray(json?.records) ? json.records : [];
     for (const r of records) {
-      const cropKey = resolveCropKey(r.commodity, cropAliases, cropCatalog);
+      const cropKey = resolveCropKey(r.commodity, cropAliases, cropCatalog, { marketScope: 'any' });
       if (!cropKey) {
         if (r.commodity) unmappedTracker?.commodities?.add(String(r.commodity));
         continue;
@@ -136,11 +137,13 @@ export async function fetchAgmarknet({
       const { yard_id, yard_gu } = resolveYard(r.market, yardsGu, unmappedTracker);
       const district_gu = resolveDistrictGu(r.district, districtsGu, unmappedTracker);
       const date = normalizeDateDDMMYYYY(r.arrival_date, todayStr);
+      const variety_gu = extractVarietyGu(cropKey, r.commodity, r.variety);
 
       rows.push({
         sourceId: 'agmarknet',
         sourceKind: 'agmarknet',
         crop_key: cropKey,
+        variety_gu,
         yard_id,
         yard_gu,
         district_gu,

@@ -1,5 +1,6 @@
 import * as cheerio from 'cheerio';
 import {
+  extractVarietyGu,
   normalizeDateDDMMYYYY,
   parseRupeeNumber,
   resolveCropKey,
@@ -63,7 +64,7 @@ export async function fetchUnjha({ todayStr, cropAliases, cropCatalog, unmappedT
     if (!rawName || !Number.isFinite(min20) || !Number.isFinite(max20)) return;
     if (min20 <= 0 || max20 <= 0) return;
 
-    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog);
+    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog, { marketScope: 'grain' });
     if (!cropKey) {
       unmappedTracker?.commodities?.add(`unjha:${rawName}`);
       return;
@@ -73,6 +74,7 @@ export async function fetchUnjha({ todayStr, cropAliases, cropCatalog, unmappedT
       sourceId: 'unjha',
       sourceKind: 'direct',
       crop_key: cropKey,
+      variety_gu: extractVarietyGu(cropKey, rawName),
       yard_id: 'unjha',
       yard_gu: 'ઊંઝા APMC',
       district_gu: 'મહેસાણા',

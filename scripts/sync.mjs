@@ -54,7 +54,8 @@ async function main() {
   const yardsGu = readJsonSafe(path.join(ROOT, 'config/yardsGu.json'));
   const yardPriority = readJsonSafe(path.join(ROOT, 'config/yardPriority.json'), []);
 
-  const existingPayload = readJsonSafe(RATES_PATH, null);
+  const freshRun = process.argv.includes('--fresh');
+  const existingPayload = freshRun ? null : readJsonSafe(RATES_PATH, null);
   const existingHealth = readJsonSafe(HEALTH_PATH, { sources: {} });
 
   const unmappedTracker = {

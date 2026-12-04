@@ -5,6 +5,7 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 import {
+  extractVarietyGu,
   isValidRate20Kg,
   mergeAndBuildPayload,
   normalizeDateDDMMYYYY,
@@ -53,6 +54,14 @@ test('normalizes Gujarat districts including Agmarknet typos and yard names stri
   assert.deepEqual(resolveYard('Ahmedabad(Chimanbhai Patal Market Vasana)', yardsGu, unmapped), {
     yard_id: 'ahmedabad',
     yard_gu: 'અમદાવાદ APMC',
+  });
+  assert.deepEqual(resolveYard('Tharad APMC', yardsGu, unmapped), {
+    yard_id: 'tharad',
+    yard_gu: 'થરાદ APMC',
+  });
+  assert.deepEqual(resolveYard('Navsari APMC', yardsGu, unmapped), {
+    yard_id: 'navsari',
+    yard_gu: 'નવસારી APMC',
   });
   assert.equal(unmapped.districts.size, 0);
   assert.equal(unmapped.yards.size, 0);
@@ -190,4 +199,111 @@ test('enforces silent big-yard ranking, direct-over-agmarknet tiebreak, >10d pru
   assert.equal(jeera.markets.find((m) => m.yard_id === 'tharad')?.is_top, true);
   assert.equal(jeera.markets.find((m) => m.yard_id === 'sami')?.is_top, false);
   assert.equal(jeera.markets.filter((m) => m.is_top).length, 1);
+});
+
+test('prevents cross-crop price collisions (tuversing, veg tuver, bunch/pura items, dry vs green chilli, raw fruits)', () => {
+  const cat = categoriesConfig.cropCatalog;
+
+  // Tuver dry grain vs Tuversing / Veg Tuver pods
+  assert.equal(resolveCropKey('તુવેર', cropAliases, cat, { marketScope: 'grain' }), 'tuver');
+  assert.equal(resolveCropKey('તુવેરસીંગ', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('તુવેરસીંગ', cropAliases, cat, { marketScope: 'any' }), null);
+  assert.equal(resolveCropKey('તુવેર', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('TUVER', cropAliases, cat, { marketScope: 'veg' }), null);
+
+  // Dry Red Chilli (Grain) vs Green Chilli (Veg)
+  assert.equal(resolveCropKey('મરચા', cropAliases, cat, { marketScope: 'grain' }), 'dry_chilli');
+  assert.equal(resolveCropKey('મરચા સુકા', cropAliases, cat, { marketScope: 'grain' }), 'dry_chilli');
+  assert.equal(resolveCropKey('મરચા', cropAliases, cat, { marketScope: 'veg' }), 'green_chilli');
+  assert.equal(resolveCropKey('મરચા લીલા', cropAliases, cat, { marketScope: 'veg' }), 'green_chilli');
+
+  // Gondal per-bunch "પુરા" items (₹1-₹20) must be skipped
+  assert.equal(resolveCropKey('મેથી પુરા', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('લસણ પુરા', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('ડુંગળી પુરા', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('સરગવો પુરા', cropAliases, cat, { marketScope: 'veg' }), null);
+
+  // Veg market Methi, Chana, Green Onion, Raw Fruits must NEVER pollute dry/ripe crops;
+  // Green Garlic, Fresh Turmeric & Radish map strictly to their own dedicated keys (never per-bunch "પુરા")
+  assert.equal(resolveCropKey('મેથી', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('મેથી', cropAliases, cat, { marketScope: 'grain' }), 'fenugreek');
+  assert.equal(resolveCropKey('ચણા લીલા', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('હળદર લીલી', cropAliases, cat, { marketScope: 'veg' }), 'green_turmeric');
+  assert.equal(resolveCropKey('લસણ લીલું', cropAliases, cat, { marketScope: 'veg' }), 'green_garlic');
+  assert.equal(resolveCropKey('LASAN LILU', cropAliases, cat, { marketScope: 'veg' }), 'green_garlic');
+  assert.equal(resolveCropKey('LASAN SUKU', cropAliases, cat, { marketScope: 'veg' }), 'dry_garlic');
+  assert.equal(resolveCropKey('મુળા', cropAliases, cat, { marketScope: 'veg' }), 'radish');
+  assert.equal(resolveCropKey('MULA', cropAliases, cat, { marketScope: 'veg' }), 'radish');
+  assert.equal(resolveCropKey('મૂળા પુરા', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('ડુંગળી લીલી', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('કાચા કેળા', cropAliases, cat, { marketScope: 'veg' }), null);
+  assert.equal(resolveCropKey('પપૈયા કાચા', cropAliases, cat, { marketScope: 'any' }), null);
+  assert.equal(resolveCropKey('ગુવાર', cropAliases, cat, { marketScope: 'veg' }), 'cluster_beans');
+  assert.equal(resolveCropKey('ગુવારનું બી', cropAliases, cat, { marketScope: 'grain' }), 'guar');
+});
+
+test('keeps distinct varieties separate (Juvar Safed/Lal/Pili, Wheat Lokvan/Tukda) without mixing min/max', () => {
+  assert.equal(extractVarietyGu('jowar', 'જુવાર સફેદ'), 'સફેદ');
+  assert.equal(extractVarietyGu('jowar', 'જુવાર લાલ'), 'લાલ');
+  assert.equal(extractVarietyGu('jowar', 'જુવાર પીળી'), 'પીળી');
+  assert.equal(extractVarietyGu('wheat', 'ઘઉં લોકવન'), 'લોકવન');
+  assert.equal(extractVarietyGu('wheat', 'ઘઉં ટુકડા'), 'ટુકડા');
+  assert.equal(extractVarietyGu('chana', 'સફેદ ચણા'), 'સફેદ (કાબુલી)');
+
+  const now = new Date('2026-12-04T14:00:00Z');
+  const out = mergeAndBuildPayload({
+    existingPayload: null,
+    incomingRecords: [
+      {
+        sourceId: 'rajkotGrain',
+        sourceKind: 'direct',
+        crop_key: 'jowar',
+        variety_gu: 'સફેદ',
+        yard_id: 'rajkot',
+        yard_gu: 'રાજકોટ APMC',
+        district_gu: 'રાજકોટ',
+        min_20kg: 1075,
+        max_20kg: 1506,
+        date: '04/12/2026',
+      },
+      {
+        sourceId: 'rajkotGrain',
+        sourceKind: 'direct',
+        crop_key: 'jowar',
+        variety_gu: 'લાલ',
+        yard_id: 'rajkot',
+        yard_gu: 'રાજકોટ APMC',
+        district_gu: 'રાજકોટ',
+        min_20kg: 1105,
+        max_20kg: 1300,
+        date: '04/12/2026',
+      },
+      {
+        sourceId: 'rajkotGrain',
+        sourceKind: 'direct',
+        crop_key: 'jowar',
+        variety_gu: 'પીળી',
+        yard_id: 'rajkot',
+        yard_gu: 'રાજકોટ APMC',
+        district_gu: 'રાજકોટ',
+        min_20kg: 461,
+        max_20kg: 525,
+        date: '04/12/2026',
+      },
+    ],
+    categoriesConfig,
+    yardPriority,
+    now,
+  });
+
+  const jowarMarkets = out.crops.jowar.markets;
+  assert.equal(jowarMarkets.length, 3);
+  assert.deepEqual(
+    jowarMarkets.map((m) => [m.variety_gu, m.min_20kg, m.max_20kg, m.is_top]),
+    [
+      ['સફેદ', 1075, 1506, true],
+      ['લાલ', 1105, 1300, false],
+      ['પીળી', 461, 525, false],
+    ]
+  );
 });

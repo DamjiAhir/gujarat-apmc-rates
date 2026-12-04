@@ -1,5 +1,6 @@
 import * as cheerio from 'cheerio';
 import {
+  extractVarietyGu,
   normalizeDateDDMMYYYY,
   parseRupeeNumber,
   resolveCropKey,
@@ -7,12 +8,13 @@ import {
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36';
 const GONDAL_PAGES = [
-  'https://apmcgondal.scmsolution.in/Daily_Rate.aspx',
-  'https://apmcgondal.scmsolution.in/Daily_Rates_Veg.aspx',
-  'https://apmcgondal.scmsolution.in/Daily_Rates_Fruits.aspx',
+  { url: 'https://apmcgondal.scmsolution.in/Daily_Rate.aspx', marketScope: 'grain' },
+  { url: 'https://apmcgondal.scmsolution.in/Daily_Rates_Veg.aspx', marketScope: 'veg' },
+  { url: 'https://apmcgondal.scmsolution.in/Daily_Rates_Fruits.aspx', marketScope: 'fruit' },
 ];
 
-async function parseSinglePage(url, todayStr, cropAliases, cropCatalog, unmappedTracker) {
+async function parseSinglePage(pageCfg, todayStr, cropAliases, cropCatalog, unmappedTracker) {
+  const { url, marketScope } = pageCfg;
   const res = await fetch(url, {
     signal: AbortSignal.timeout(12000),
     headers: { 'User-Agent': UA },
@@ -37,7 +39,7 @@ async function parseSinglePage(url, todayStr, cropAliases, cropCatalog, unmapped
     const max20 = parseRupeeNumber(cells[3]);
     if (!rawName || !Number.isFinite(min20) || !Number.isFinite(max20)) return;
 
-    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog);
+    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog, { marketScope });
     if (!cropKey) {
       unmappedTracker?.commodities?.add(`gondal:${rawName}`);
       return;
@@ -47,6 +49,7 @@ async function parseSinglePage(url, todayStr, cropAliases, cropCatalog, unmapped
       sourceId: 'gondal',
       sourceKind: 'direct',
       crop_key: cropKey,
+      variety_gu: extractVarietyGu(cropKey, rawName),
       yard_id: 'gondal',
       yard_gu: 'ગોંડલ APMC',
       district_gu: 'રાજકોટ',

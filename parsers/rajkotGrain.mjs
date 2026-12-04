@@ -1,5 +1,6 @@
 import * as cheerio from 'cheerio';
 import {
+  extractVarietyGu,
   normalizeDateDDMMYYYY,
   parseRupeeNumber,
   resolveCropKey,
@@ -42,7 +43,8 @@ export async function fetchRajkotErp({
     highClone.find('span').remove();
     const max20 = parseRupeeNumber(highClone.text());
 
-    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog);
+    const marketScope = jansiType === 2 ? 'veg' : 'grain';
+    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog, { marketScope });
     if (!cropKey) {
       if (rawName) unmappedTracker?.commodities?.add(`rajkot:${rawName}`);
       return;
@@ -52,6 +54,7 @@ export async function fetchRajkotErp({
       sourceId,
       sourceKind: 'direct',
       crop_key: cropKey,
+      variety_gu: extractVarietyGu(cropKey, rawName),
       yard_id: 'rajkot',
       yard_gu: 'રાજકોટ APMC',
       district_gu: 'રાજકોટ',

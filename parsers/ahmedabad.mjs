@@ -1,4 +1,5 @@
 import {
+  extractVarietyGu,
   normalizeDateDDMMYYYY,
   quintalTo20Kg,
   resolveCropKey,
@@ -47,7 +48,8 @@ export async function fetchAhmedabad({ todayStr, cropAliases, cropCatalog, unmap
     const max20 = quintalTo20Kg(item.MaxRate);
     if (min20 <= 0 || max20 <= 0) continue;
 
-    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog);
+    // apmcahmedabad.com publishes Ahmedabad Sardar Patel Vegetable & Fruit Market rates
+    const cropKey = resolveCropKey(rawName, cropAliases, cropCatalog, { marketScope: 'veg' });
     if (!cropKey) {
       unmappedTracker?.commodities?.add(`ahmedabad:${rawName}`);
       continue;
@@ -58,6 +60,7 @@ export async function fetchAhmedabad({ todayStr, cropAliases, cropCatalog, unmap
       sourceId: 'ahmedabad',
       sourceKind: 'direct',
       crop_key: cropKey,
+      variety_gu: extractVarietyGu(cropKey, rawName),
       yard_id: 'ahmedabad',
       yard_gu: 'અમદાવાદ APMC',
       district_gu: 'અમદાવાદ',

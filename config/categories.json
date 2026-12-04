@@ -24,7 +24,6 @@
         "peanut_kernels",
         "tobacco",
         "jaggery",
-        "erandi",
         "asaliyo"
       ]
     },
@@ -45,15 +44,11 @@
         "turmeric"
       ],
       "more": [
+        "green_garlic",
+        "green_turmeric",
         "dill_seed",
         "kalonji",
-        "dry_ginger",
-        "mustard_small",
-        "bay_leaf",
-        "clove",
-        "cardamom",
-        "black_pepper",
-        "cinnamon"
+        "dry_ginger"
       ]
     },
     {
@@ -105,6 +100,7 @@
       "more": [
         "cauliflower",
         "carrot",
+        "radish",
         "cucumber",
         "bitter_gourd",
         "cluster_beans",
@@ -156,7 +152,7 @@
     "soybean": { "name_gu": "સોયાબીન", "name_en": "Soybean", "category_id": "cash_oil" },
     "guar": { "name_gu": "ગવાર", "name_en": "Guar Seed", "category_id": "cash_oil" },
     "black_sesame": { "name_gu": "કાળા તલ", "name_en": "Black Sesame", "category_id": "cash_oil" },
-    "rai": { "name_gu": "રાય", "name_en": "Rai", "category_id": "cash_oil" },
+    "rai": { "name_gu": "રાય / રાઈ", "name_en": "Rai (Small Mustard)", "category_id": "cash_oil" },
     "kapasiya": { "name_gu": "કપાસિયા", "name_en": "Cotton Seed", "category_id": "cash_oil" },
     "sunflower": { "name_gu": "સૂર્યમુખી", "name_en": "Sunflower", "category_id": "cash_oil" },
     "alsi": { "name_gu": "અળસી", "name_en": "Linseed", "category_id": "cash_oil" },
@@ -164,7 +160,6 @@
     "peanut_kernels": { "name_gu": "મગફળી દાણા", "name_en": "Peanut Kernels", "category_id": "cash_oil" },
     "tobacco": { "name_gu": "તમાકુ", "name_en": "Tobacco", "category_id": "cash_oil" },
     "jaggery": { "name_gu": "ગોળ", "name_en": "Jaggery", "category_id": "cash_oil" },
-    "erandi": { "name_gu": "એરંડી", "name_en": "Castor Small", "category_id": "cash_oil" },
     "asaliyo": { "name_gu": "અસાળિયો", "name_en": "Asaliyo", "category_id": "cash_oil" },
 
     "jeera": { "name_gu": "જીરું", "name_en": "Cumin (Jeera)", "category_id": "spices" },
@@ -172,19 +167,15 @@
     "fennel": { "name_gu": "વરિયાળી", "name_en": "Fennel (Variali)", "category_id": "spices" },
     "isabgul": { "name_gu": "ઇસબગુલ", "name_en": "Isabgul", "category_id": "spices" },
     "dry_garlic": { "name_gu": "લસણ (સૂકું)", "name_en": "Dry Garlic", "category_id": "spices" },
+    "green_garlic": { "name_gu": "લીલું લસણ", "name_en": "Green Garlic", "category_id": "spices" },
     "fenugreek": { "name_gu": "મેથી", "name_en": "Fenugreek (Methi)", "category_id": "spices" },
     "ajwain": { "name_gu": "અજમો", "name_en": "Ajwain", "category_id": "spices" },
     "dry_chilli": { "name_gu": "સૂકું મરચું", "name_en": "Dry Chilli", "category_id": "spices" },
     "turmeric": { "name_gu": "હળદર", "name_en": "Turmeric", "category_id": "spices" },
+    "green_turmeric": { "name_gu": "લીલી હળદર", "name_en": "Fresh Turmeric", "category_id": "spices" },
     "dill_seed": { "name_gu": "સવા", "name_en": "Dill Seed (Suva)", "category_id": "spices" },
     "kalonji": { "name_gu": "કાળું જીરું", "name_en": "Kalonji", "category_id": "spices" },
     "dry_ginger": { "name_gu": "સૂંઠ", "name_en": "Dry Ginger", "category_id": "spices" },
-    "mustard_small": { "name_gu": "રાઈ", "name_en": "Small Mustard", "category_id": "spices" },
-    "bay_leaf": { "name_gu": "તમાલપત્ર", "name_en": "Bay Leaf", "category_id": "spices" },
-    "clove": { "name_gu": "લવિંગ", "name_en": "Clove", "category_id": "spices" },
-    "cardamom": { "name_gu": "ઇલાયચી", "name_en": "Cardamom", "category_id": "spices" },
-    "black_pepper": { "name_gu": "કાળા મરી", "name_en": "Black Pepper", "category_id": "spices" },
-    "cinnamon": { "name_gu": "તજ", "name_en": "Cinnamon", "category_id": "spices" },
 
     "wheat": { "name_gu": "ઘઉં", "name_en": "Wheat", "category_id": "grains" },
     "bajra": { "name_gu": "બાજરી", "name_en": "Bajra", "category_id": "grains" },
@@ -218,6 +209,7 @@
     "lemon": { "name_gu": "લીંબુ", "name_en": "Lemon", "category_id": "veg" },
     "cauliflower": { "name_gu": "ફુલાવર", "name_en": "Cauliflower", "category_id": "veg" },
     "carrot": { "name_gu": "ગાજર", "name_en": "Carrot", "category_id": "veg" },
+    "radish": { "name_gu": "મૂળા", "name_en": "Radish (Mula)", "category_id": "veg" },
     "cucumber": { "name_gu": "કાકડી", "name_en": "Cucumber", "category_id": "veg" },
     "bitter_gourd": { "name_gu": "કારેલા", "name_en": "Bitter Gourd", "category_id": "veg" },
     "cluster_beans": { "name_gu": "ગવાર શીંગ", "name_en": "Cluster Beans", "category_id": "veg" },
