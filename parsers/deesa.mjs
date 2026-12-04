@@ -1,3 +1,4 @@
+import https from 'node:https';
 import * as cheerio from 'cheerio';
 import {
   normalizeDateDDMMYYYY,
@@ -7,13 +8,60 @@ import {
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36';
 
-export async function fetchDeesa({ todayStr, cropAliases, cropCatalog, unmappedTracker }) {
-  const res = await fetch('https://apmcdeesa.com/', {
-    signal: AbortSignal.timeout(12000),
-    headers: { 'User-Agent': UA },
+function fetchHtmlWithTimeout(urlStr, timeoutMs = 20000) {
+  return new Promise((resolve, reject) => {
+    const req = https.request(
+      new URL(urlStr),
+      {
+        method: 'GET',
+        family: 4,
+        timeout: timeoutMs,
+        headers: {
+          'User-Agent': UA,
+          Accept: 'text/html,application/xhtml+xml,*/*',
+          Connection: 'close',
+        },
+      },
+      (res) => {
+        const status = res.statusCode || 0;
+        const chunks = [];
+        res.on('data', (c) => chunks.push(c));
+        res.on('end', () => {
+          if (status < 200 || status >= 300) {
+            reject(new Error(`HTTP ${status}`));
+            return;
+          }
+          resolve(Buffer.concat(chunks).toString('utf8'));
+        });
+      }
+    );
+    req.on('timeout', () => {
+      const err = new Error(`Timeout after ${timeoutMs}ms`);
+      err.code = 'ETIMEDOUT';
+      req.destroy(err);
+    });
+    req.on('error', reject);
+    req.end();
   });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const html = await res.text();
+}
+
+async function fetchDeesaHtml() {
+  let lastErr;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      return await fetchHtmlWithTimeout('https://apmcdeesa.com/', 20000);
+    } catch (err) {
+      lastErr = err;
+      if (attempt < 2) {
+        await new Promise((r) => setTimeout(r, 1500));
+      }
+    }
+  }
+  throw lastErr;
+}
+
+export async function fetchDeesa({ todayStr, cropAliases, cropCatalog, unmappedTracker }) {
+  const html = await fetchDeesaHtml();
   const $ = cheerio.load(html);
 
   const rows = [];

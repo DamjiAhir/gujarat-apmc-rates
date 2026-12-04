@@ -529,7 +529,9 @@
     "લીલા વાલ": "val",
     "papadi": "val",
     "લીલા વટાણા": "dry_peas",
-    "lila chana": "chana"
+    "lila chana": "chana",
+    "suwa - dill seed": "dill_seed",
+    "હળદર લીલી": "turmeric"
   },
   "contains": [
     { "match": "કપાસિયા", "key": "kapasiya" },
