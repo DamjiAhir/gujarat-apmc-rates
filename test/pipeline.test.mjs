@@ -307,3 +307,69 @@ test('keeps distinct varieties separate (Juvar Safed/Lal/Pili, Wheat Lokvan/Tukd
     ]
   );
 });
+
+test('maps live Agmarknet spellings, prefix APMC yards, Black Sesame variety, and stale-site fallback cleanly', () => {
+  const cat = categoriesConfig.cropCatalog;
+
+  // Live Agmarknet exact spellings (must NEVER route Red/Black/Green Gram into chana!)
+  assert.equal(resolveCropKey('Red gram/Arhar/Tur(whole)', cropAliases, cat), 'tuver');
+  assert.equal(extractVarietyGu('tuver', 'Red gram/Arhar/Tur(whole)', 'Other'), '');
+  assert.equal(resolveCropKey('Green Gram(Moong)(Whole)', cropAliases, cat), 'moong');
+  assert.equal(resolveCropKey('Black Gram(Urd Beans)(Whole)', cropAliases, cat), 'urad');
+  assert.equal(resolveCropKey('Black Gram Dal(Urd Dal)', cropAliases, cat), null);
+  assert.equal(resolveCropKey('Bengal Gram(Gram)(Whole)', cropAliases, cat), 'chana');
+  assert.equal(resolveCropKey('Corriander seed', cropAliases, cat), 'coriander');
+  assert.equal(resolveCropKey('Soanf', cropAliases, cat), 'fennel');
+  assert.equal(resolveCropKey('Cowpea(Lobia/Karamani)', cropAliases, cat), 'choli');
+  assert.equal(resolveCropKey('Cowpea(Veg)', cropAliases, cat), null);
+  assert.equal(resolveCropKey('Ground Nut Seed', cropAliases, cat), 'peanut_kernels');
+  assert.equal(resolveCropKey('Chikoos(Sapota)', cropAliases, cat), 'chikoo');
+  assert.equal(resolveCropKey('Asalia', cropAliases, cat), 'asaliyo');
+  assert.equal(resolveCropKey('Rajgir', cropAliases, cat), 'rajgaro');
+  assert.equal(resolveCropKey('Seetapal', cropAliases, cat), 'custard_apple');
+  assert.equal(
+    resolveCropKey('Sesamum(Sesame,Gingelly,Til)', cropAliases, cat, { rawVariety: 'Black' }),
+    'black_sesame'
+  );
+  assert.equal(
+    resolveCropKey('Sesamum(Sesame,Gingelly,Til)', cropAliases, cat, { rawVariety: 'White' }),
+    'sesame'
+  );
+
+  // Prefix APMC yards & Agmarknet typos -> 100% strict Gujarati
+  const unmapped = { districts: new Set(), yards: new Set() };
+  assert.equal(resolveDistrictGu('Chhota Udaipur', districtsGu, unmapped), 'છોટા ઉદેપુર');
+  assert.deepEqual(resolveYard('APMC HALVAD', yardsGu, unmapped), { yard_id: 'halvad', yard_gu: 'હળવદ APMC' });
+  assert.deepEqual(resolveYard('APMC ANAND', yardsGu, unmapped), { yard_id: 'anand', yard_gu: 'આણંદ APMC' });
+  assert.deepEqual(resolveYard('APMC Bagasara', yardsGu, unmapped), { yard_id: 'bagasara', yard_gu: 'બગસરા APMC' });
+  assert.deepEqual(resolveYard('Manavdar APMC', yardsGu, unmapped), { yard_id: 'manavadar', yard_gu: 'માણાવદર APMC' });
+  assert.deepEqual(resolveYard('Taleja APMC', yardsGu, unmapped), { yard_id: 'talaja', yard_gu: 'તળાજા APMC' });
+  assert.deepEqual(resolveYard('Nadiyad(Piplag) APMC', yardsGu, unmapped), { yard_id: 'nadiad', yard_gu: 'નડિયાદ APMC' });
+  assert.equal(unmapped.districts.size, 0);
+  assert.equal(unmapped.yards.size, 0);
+
+  // Stale Direct APMC site falls back to fresher Agmarknet; fresh Direct APMC deduplicates Agmarknet
+  const now = new Date('2026-12-04T14:00:00Z');
+  const out = mergeAndBuildPayload({
+    existingPayload: null,
+    incomingRecords: [
+      // Rajkot Direct (04/12) vs Rajkot Agmarknet (04/12 with different variety "શરબતી") -> Direct wins ONLY!
+      { sourceId: 'rajkotGrain', sourceKind: 'direct', crop_key: 'wheat', variety_gu: 'ટુકડા', yard_id: 'rajkot', yard_gu: 'રાજકોટ APMC', district_gu: 'રાજકોટ', min_20kg: 550, max_20kg: 717, date: '04/12/2026' },
+      { sourceId: 'rajkotGrain', sourceKind: 'direct', crop_key: 'wheat', variety_gu: 'લોકવન', yard_id: 'rajkot', yard_gu: 'રાજકોટ APMC', district_gu: 'રાજકોટ', min_20kg: 558, max_20kg: 641, date: '04/12/2026' },
+      { sourceId: 'agmarknet', sourceKind: 'agmarknet', crop_key: 'wheat', variety_gu: 'શરબતી', yard_id: 'rajkot', yard_gu: 'રાજકોટ APMC', district_gu: 'રાજકોટ', min_20kg: 550, max_20kg: 717, date: '04/12/2026' },
+      // Junagadh Direct STALE (01/12) vs Junagadh Agmarknet FRESH (04/12) -> Agmarknet wins cleanly!
+      { sourceId: 'junagadh', sourceKind: 'direct', crop_key: 'wheat', variety_gu: 'લોકવન', yard_id: 'junagadh', yard_gu: 'જૂનાગઢ APMC', district_gu: 'જૂનાગઢ', min_20kg: 450, max_20kg: 550, date: '01/12/2026' },
+      { sourceId: 'agmarknet', sourceKind: 'agmarknet', crop_key: 'wheat', variety_gu: 'લોકવન', yard_id: 'junagadh', yard_gu: 'જૂનાગઢ APMC', district_gu: 'જૂનાગઢ', min_20kg: 480, max_20kg: 609, date: '04/12/2026' },
+    ],
+    categoriesConfig,
+    yardPriority,
+    now,
+  });
+
+  const rajkotWheat = out.crops.wheat.markets.filter((m) => m.yard_id === 'rajkot');
+  assert.equal(rajkotWheat.length, 2); // No duplicate શરબતી from Agmarknet!
+  const junagadhWheat = out.crops.wheat.markets.filter((m) => m.yard_id === 'junagadh');
+  assert.equal(junagadhWheat.length, 1);
+  assert.equal(junagadhWheat[0].date, '04/12/2026');
+  assert.equal(junagadhWheat[0].max_20kg, 609);
+});

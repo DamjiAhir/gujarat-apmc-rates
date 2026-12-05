@@ -127,7 +127,10 @@ export async function fetchAgmarknet({
     const json = await fetchPageWithRetry(url);
     const records = Array.isArray(json?.records) ? json.records : [];
     for (const r of records) {
-      const cropKey = resolveCropKey(r.commodity, cropAliases, cropCatalog, { marketScope: 'any' });
+      const cropKey = resolveCropKey(r.commodity, cropAliases, cropCatalog, {
+        marketScope: 'any',
+        rawVariety: r.variety,
+      });
       if (!cropKey) {
         if (r.commodity) unmappedTracker?.commodities?.add(String(r.commodity));
         continue;
