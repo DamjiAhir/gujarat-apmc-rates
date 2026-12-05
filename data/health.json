@@ -1,96 +1,131 @@
 {
-  "last_run_iso": "2026-12-04T17:58:38Z",
-  "last_run_label": "04/12/2026 • 11:28 PM",
-  "agmarknet_enabled": false,
-  "active_crops": 75,
-  "total_crop_yard_rows": 262,
-  "payload_bytes": 56388,
+  "last_run_iso": "2026-12-05T16:07:49Z",
+  "last_run_label": "05/12/2026 • 09:37 PM",
+  "agmarknet_enabled": true,
+  "active_crops": 80,
+  "total_crop_yard_rows": 970,
+  "payload_bytes": 172150,
   "sources": {
     "agmarknet": {
-      "status": "skipped",
-      "reason": "DATA_GOV_API_KEY not configured",
-      "rows": 0,
-      "ms": 17,
+      "status": "ok",
+      "rows": 855,
+      "ms": 2759,
       "consecutive_failures": 0,
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     },
     "rajkotGrain": {
       "status": "ok",
-      "rows": 38,
-      "ms": 651,
+      "rows": 36,
+      "ms": 1471,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T17:58:38Z",
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     },
     "rajkotVeg": {
       "status": "ok",
       "rows": 23,
-      "ms": 661,
+      "ms": 1523,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T17:58:38Z",
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     },
     "gondal": {
       "status": "ok",
-      "rows": 63,
-      "ms": 1128,
+      "rows": 61,
+      "ms": 2031,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T17:58:38Z",
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     },
     "junagadh": {
       "status": "ok",
-      "rows": 45,
-      "ms": 1411,
+      "rows": 41,
+      "ms": 3710,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T17:58:38Z",
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 7,
-      "ms": 3841,
+      "ms": 1489,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T17:58:38Z",
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 23,
-      "ms": 391,
+      "ms": 1087,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T17:58:38Z",
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     },
     "deesa": {
       "status": "ok",
       "rows": 32,
-      "ms": 1509,
+      "ms": 2526,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T17:58:38Z",
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 31,
-      "ms": 2255,
+      "ms": 1677,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-04T17:58:38Z",
-      "last_run_iso": "2026-12-04T17:58:38Z"
+      "last_ok_iso": "2026-12-05T16:07:49Z",
+      "last_run_iso": "2026-12-05T16:07:49Z"
     }
   },
   "unmapped": {
-    "districts": [],
-    "yards": [],
+    "districts": [
+      "Vadodara(Baroda)"
+    ],
+    "yards": [
+      "Chikli(Khorgam) APMC",
+      "Godhra Kakanpur APMC",
+      "The Agricultural Produce Market Committee-Amreli",
+      "Uchhal APMC",
+      "Vagodiya APMC"
+    ],
     "commodities": [
+      "Beans",
+      "Beetroot",
+      "Big Gram",
+      "Chili Red",
+      "Cowpea(Veg)",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "Foxtail Millet(Navane)",
+      "French Beans(Frasbean)",
+      "Gram Raw(Chholia)",
+      "Kulthi(Horse Gram)",
+      "Long Melon(Kakri)",
+      "Mango(Raw-Ripe)",
+      "Methi(Leaves)",
+      "Mint(Pudina)",
+      "Moath Dal",
+      "Onion Green",
+      "Other Pulses",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
+      "Pegeon Pea(Arhar Fali)",
+      "Pointed gourd(Parval)",
+      "Pumpkin",
+      "Spinach",
+      "Sponge gourd",
+      "Surat Beans(Papadi)",
+      "Yam(Ratalu)",
       "ahmedabad:ADVI",
       "ahmedabad:BHUTTA",
       "ahmedabad:BIT",
@@ -139,37 +174,12 @@
       "gondal:પાલક પુરા",
       "gondal:પોપૈયા",
       "gondal:ફોદીનો પુરા",
+      "gondal:બીટ પુરા",
       "gondal:મકાઈ ડોડા",
       "gondal:મૂળા પુરા",
       "gondal:મેથી પુરા",
       "gondal:લસણ પુરા",
-      "gondal:વટાણા",
-      "gondal:વાલ",
-      "gondal:વાલોર",
-      "gondal:સરગવો પુરા",
-      "junagadh:ગલકા",
-      "junagadh:ચીભડા",
-      "junagadh:ચોળી",
-      "junagadh:પપૈયા કાચા",
-      "junagadh:લીલા વટાણા",
-      "junagadh:લીલા વાલ",
-      "junagadh:વાલોળ",
-      "rajkot:કળથી",
-      "rajkot:ગલકા",
-      "rajkot:ચણા લીલા",
-      "rajkot:ચોળાસીંગ",
-      "rajkot:ડુંગળી લીલી",
-      "rajkot:તુવેરસીંગ",
-      "rajkot:પરવર",
-      "rajkot:બીટ",
-      "rajkot:મકાઇ લીલી",
-      "rajkot:મેથી",
-      "rajkot:રજકાનું બી",
-      "rajkot:રાજમા",
-      "rajkot:વટાણા",
-      "rajkot:વાલ",
-      "rajkot:વાલોળ",
-      "rajkot:સુરણ"
+      "gondal:વટાણા"
     ]
   }
 }
