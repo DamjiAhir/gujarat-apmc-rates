@@ -1,5 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "regions": ["bom1"],
-  "ignoreCommand": "git diff HEAD^ HEAD --quiet -- api/ vercel.json package.json"
+  "rewrites": [
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-policy.html"
+    }
+  ],
+  "ignoreCommand": "git diff HEAD^ HEAD --quiet -- api/ vercel.json package.json privacy-policy.html"
 }
