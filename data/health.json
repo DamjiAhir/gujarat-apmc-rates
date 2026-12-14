@@ -1,98 +1,99 @@
 {
-  "last_run_iso": "2026-12-13T22:38:20Z",
-  "last_run_label": "14/12/2026 • 04:08 AM",
+  "last_run_iso": "2026-12-14T01:16:47Z",
+  "last_run_label": "14/12/2026 • 06:46 AM",
   "agmarknet_enabled": true,
   "active_crops": 81,
   "total_crop_yard_rows": 1323,
   "payload_bytes": 228859,
   "sources": {
     "agmarknet": {
-      "status": "ok",
-      "rows": 51,
-      "ms": 1290,
+      "status": "empty",
+      "rows": 0,
+      "ms": 1238,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-13T22:38:20Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "last_ok_iso": "2026-12-14T01:16:47Z",
+      "last_run_iso": "2026-12-14T01:16:47Z"
     },
     "rajkotGrain": {
       "status": "empty",
       "rows": 0,
-      "ms": 1603,
+      "ms": 1779,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-13T22:38:20Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "last_ok_iso": "2026-12-14T01:16:47Z",
+      "last_run_iso": "2026-12-14T01:16:47Z"
     },
     "rajkotVeg": {
       "status": "error",
       "error_code": "timeout",
       "error_message": "The operation was aborted due to timeout [23]",
       "rows": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_ok_iso": "2026-12-13T18:38:01Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "last_run_iso": "2026-12-14T01:16:47Z"
     },
     "gondal": {
       "status": "empty",
       "rows": 0,
-      "ms": 1967,
+      "ms": 2323,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-13T22:38:20Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "last_ok_iso": "2026-12-14T01:16:47Z",
+      "last_run_iso": "2026-12-14T01:16:47Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 3442,
+      "ms": 3304,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-13T22:38:20Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "last_ok_iso": "2026-12-14T01:16:47Z",
+      "last_run_iso": "2026-12-14T01:16:47Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1588,
+      "ms": 1951,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-13T22:38:20Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "last_ok_iso": "2026-12-14T01:16:47Z",
+      "last_run_iso": "2026-12-14T01:16:47Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 23,
-      "ms": 1349,
+      "ms": 1461,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-13T22:38:20Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "last_ok_iso": "2026-12-14T01:16:47Z",
+      "last_run_iso": "2026-12-14T01:16:47Z"
     },
     "deesa": {
-      "status": "error",
-      "error_code": "timeout",
-      "error_message": "Timeout after 20000ms [ETIMEDOUT]",
-      "rows": 0,
-      "consecutive_failures": 1,
-      "last_ok_iso": "2026-12-13T18:38:01Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "status": "ok",
+      "rows": 30,
+      "ms": 1331,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-14T01:16:47Z",
+      "last_run_iso": "2026-12-14T01:16:47Z"
     },
     "ahmedabad": {
       "status": "empty",
       "rows": 0,
-      "ms": 1858,
+      "ms": 2120,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-13T22:38:20Z",
-      "last_run_iso": "2026-12-13T22:38:20Z"
+      "last_ok_iso": "2026-12-14T01:16:47Z",
+      "last_run_iso": "2026-12-14T01:16:47Z"
     }
   },
   "unmapped": {
     "districts": [],
     "yards": [],
     "commodities": [
-      "Moath Dal"
+      "deesa:chola",
+      "deesa:rajka bajari"
     ]
   }
 }
