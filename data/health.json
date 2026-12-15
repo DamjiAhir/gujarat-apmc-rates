@@ -1,137 +1,97 @@
 {
-  "last_run_iso": "2026-12-14T20:11:49Z",
-  "last_run_label": "15/12/2026 • 01:41 AM",
+  "last_run_iso": "2026-12-15T03:14:33Z",
+  "last_run_label": "15/12/2026 • 08:44 AM",
   "agmarknet_enabled": true,
   "active_crops": 81,
   "total_crop_yard_rows": 1343,
   "payload_bytes": 232362,
   "sources": {
     "agmarknet": {
-      "status": "ok",
-      "rows": 925,
-      "ms": 3461,
+      "status": "empty",
+      "rows": 0,
+      "ms": 1076,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-14T20:11:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "last_ok_iso": "2026-12-15T03:14:33Z",
+      "last_run_iso": "2026-12-15T03:14:33Z"
     },
     "rajkotGrain": {
-      "status": "error",
-      "error_code": "timeout",
-      "error_message": "The operation was aborted due to timeout [23]",
+      "status": "empty",
       "rows": 0,
-      "consecutive_failures": 1,
-      "last_ok_iso": "2026-12-14T05:59:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "ms": 1585,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-15T03:14:33Z",
+      "last_run_iso": "2026-12-15T03:14:33Z"
     },
     "rajkotVeg": {
       "status": "empty",
       "rows": 0,
-      "ms": 1582,
+      "ms": 1520,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-14T20:11:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "last_ok_iso": "2026-12-15T03:14:33Z",
+      "last_run_iso": "2026-12-15T03:14:33Z"
     },
     "gondal": {
       "status": "empty",
       "rows": 0,
-      "ms": 2035,
+      "ms": 2083,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-14T20:11:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "last_ok_iso": "2026-12-15T03:14:33Z",
+      "last_run_iso": "2026-12-15T03:14:33Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 3862,
+      "ms": 3782,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-14T20:11:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "last_ok_iso": "2026-12-15T03:14:33Z",
+      "last_run_iso": "2026-12-15T03:14:33Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 8,
-      "ms": 1793,
+      "ms": 1477,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-14T20:11:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "last_ok_iso": "2026-12-15T03:14:33Z",
+      "last_run_iso": "2026-12-15T03:14:33Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 1304,
+      "ms": 1118,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-14T20:11:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "last_ok_iso": "2026-12-15T03:14:33Z",
+      "last_run_iso": "2026-12-15T03:14:33Z"
     },
     "deesa": {
-      "status": "ok",
-      "rows": 31,
-      "ms": 1405,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 2,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "Timeout after 20000ms [ETIMEDOUT]",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-14T20:11:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "last_run_iso": "2026-12-15T03:14:33Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 32,
-      "ms": 1542,
+      "ms": 1673,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-14T20:11:49Z",
-      "last_run_iso": "2026-12-14T20:11:49Z"
+      "last_ok_iso": "2026-12-15T03:14:33Z",
+      "last_run_iso": "2026-12-15T03:14:33Z"
     }
   },
   "unmapped": {
-    "districts": [
-      "Vadodara(Baroda)"
-    ],
-    "yards": [
-      "Chikli(Khorgam) APMC",
-      "Godhra Kakanpur APMC",
-      "Gogamba APMC",
-      "Gogamba(Similiya) APMC",
-      "Jam Khambalia APMC",
-      "The Agricultural Produce Market Committee-Amreli",
-      "Vagodiya APMC"
-    ],
+    "districts": [],
+    "yards": [],
     "commodities": [
-      "Beans",
-      "Beetroot",
-      "Big Gram",
-      "Chili Red",
-      "Cowpea(Veg)",
-      "Elephant Yam(Suran)/Amorphophallus",
-      "French Beans(Frasbean)",
-      "Gram Raw(Chholia)",
-      "Indian Beans(Seam)",
-      "Kulthi(Horse Gram)",
-      "Long Melon(Kakri)",
-      "Mango(Raw-Ripe)",
-      "Methi(Leaves)",
-      "Millets",
-      "Mint(Pudina)",
-      "Moath Dal",
-      "Onion Green",
-      "Other Pulses",
-      "Papaya(Raw)",
-      "Pea Pod/Pea Cod/हरी मटर",
-      "Peas Wet",
-      "Pegeon Pea(Arhar Fali)",
-      "Pointed gourd(Parval)",
-      "Pumpkin",
-      "Rat Tail Radish(Mogari)",
-      "Sanai/Sunhemp",
-      "Spinach",
-      "Sponge gourd",
-      "Surat Beans(Papadi)",
-      "Yam(Ratalu)",
       "ahmedabad:ADVI",
       "ahmedabad:BHUTTA",
       "ahmedabad:BIT",
@@ -159,8 +119,7 @@
       "ahmedabad:TANDALJO",
       "ahmedabad:TUVER",
       "ahmedabad:VALOR",
-      "ahmedabad:VATANA",
-      "deesa:rajka bajari"
+      "ahmedabad:VATANA"
     ]
   }
 }
