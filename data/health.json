@@ -1,91 +1,91 @@
 {
-  "last_run_iso": "2026-12-16T06:54:06Z",
-  "last_run_label": "16/12/2026 • 12:24 PM",
+  "last_run_iso": "2026-12-16T07:35:43Z",
+  "last_run_label": "16/12/2026 • 01:05 PM",
   "agmarknet_enabled": true,
   "active_crops": 81,
-  "total_crop_yard_rows": 1342,
-  "payload_bytes": 232213,
+  "total_crop_yard_rows": 1344,
+  "payload_bytes": 232549,
   "sources": {
     "agmarknet": {
       "status": "ok",
-      "rows": 88,
-      "ms": 1916,
+      "rows": 227,
+      "ms": 2508,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     },
     "rajkotGrain": {
       "status": "empty",
       "rows": 0,
-      "ms": 1617,
+      "ms": 1627,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     },
     "rajkotVeg": {
       "status": "empty",
       "rows": 0,
-      "ms": 1609,
+      "ms": 1644,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     },
     "gondal": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 3752,
+      "status": "ok",
+      "rows": 26,
+      "ms": 2627,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     },
     "junagadh": {
       "status": "ok",
       "rows": 52,
-      "ms": 4152,
+      "ms": 3873,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 7,
-      "ms": 1771,
+      "ms": 1610,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 1407,
+      "ms": 1320,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     },
     "deesa": {
       "status": "ok",
       "rows": 31,
-      "ms": 1469,
+      "ms": 1291,
       "consecutive_failures": 0,
-      "recovered_from_failures": 2,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     },
     "ahmedabad": {
       "status": "empty",
       "rows": 0,
-      "ms": 1617,
+      "ms": 1456,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T06:54:06Z",
-      "last_run_iso": "2026-12-16T06:54:06Z"
+      "last_ok_iso": "2026-12-16T07:35:43Z",
+      "last_run_iso": "2026-12-16T07:35:43Z"
     }
   },
   "unmapped": {
@@ -95,10 +95,24 @@
       "Limdi APMC"
     ],
     "commodities": [
+      "Cowpea(Veg)",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "Gram Raw(Chholia)",
       "Methi(Leaves)",
+      "Millets",
+      "Mint(Pudina)",
+      "Onion Green",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Pegeon Pea(Arhar Fali)",
       "Pointed gourd(Parval)",
+      "Pumpkin",
+      "Spinach",
+      "Sponge gourd",
+      "Surat Beans(Papadi)",
+      "Yam(Ratalu)",
       "deesa:castar",
       "deesa:rajka bajari",
+      "gondal:ગોગળી",
       "junagadh:ગલકા",
       "junagadh:ચીભડા",
       "junagadh:ચોળી",
