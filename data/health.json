@@ -1,91 +1,91 @@
 {
-  "last_run_iso": "2026-12-16T19:35:06Z",
-  "last_run_label": "17/12/2026 • 01:05 AM",
+  "last_run_iso": "2026-12-16T20:48:09Z",
+  "last_run_label": "17/12/2026 • 02:18 AM",
   "agmarknet_enabled": true,
   "active_crops": 81,
   "total_crop_yard_rows": 1356,
-  "payload_bytes": 234489,
+  "payload_bytes": 234490,
   "sources": {
     "agmarknet": {
       "status": "ok",
-      "rows": 882,
-      "ms": 4287,
+      "rows": 883,
+      "ms": 3623,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T19:35:06Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "last_ok_iso": "2026-12-16T20:48:09Z",
+      "last_run_iso": "2026-12-16T20:48:09Z"
     },
     "rajkotGrain": {
-      "status": "empty",
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "The operation was aborted due to timeout [23]",
       "rows": 0,
-      "ms": 1667,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-16T19:35:06Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "last_run_iso": "2026-12-16T20:48:09Z"
     },
     "rajkotVeg": {
       "status": "empty",
       "rows": 0,
-      "ms": 1664,
+      "ms": 1428,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T19:35:06Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "last_ok_iso": "2026-12-16T20:48:09Z",
+      "last_run_iso": "2026-12-16T20:48:09Z"
     },
     "gondal": {
       "status": "empty",
       "rows": 0,
-      "ms": 2079,
+      "ms": 1951,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T19:35:06Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "last_ok_iso": "2026-12-16T20:48:09Z",
+      "last_run_iso": "2026-12-16T20:48:09Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 3504,
+      "ms": 3319,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T19:35:06Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "last_ok_iso": "2026-12-16T20:48:09Z",
+      "last_run_iso": "2026-12-16T20:48:09Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 8,
-      "ms": 1947,
+      "ms": 1375,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T19:35:06Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "last_ok_iso": "2026-12-16T20:48:09Z",
+      "last_run_iso": "2026-12-16T20:48:09Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 1387,
+      "ms": 1054,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T19:35:06Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "last_ok_iso": "2026-12-16T20:48:09Z",
+      "last_run_iso": "2026-12-16T20:48:09Z"
     },
     "deesa": {
-      "status": "error",
-      "error_code": "timeout",
-      "error_message": "Timeout after 20000ms [ETIMEDOUT]",
-      "rows": 0,
-      "consecutive_failures": 1,
-      "last_ok_iso": "2026-12-16T17:47:17Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "status": "ok",
+      "rows": 31,
+      "ms": 1404,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-16T20:48:09Z",
+      "last_run_iso": "2026-12-16T20:48:09Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 31,
-      "ms": 1793,
+      "ms": 1555,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T19:35:06Z",
-      "last_run_iso": "2026-12-16T19:35:06Z"
+      "last_ok_iso": "2026-12-16T20:48:09Z",
+      "last_run_iso": "2026-12-16T20:48:09Z"
     }
   },
   "unmapped": {
@@ -158,7 +158,10 @@
       "ahmedabad:TANDALJO",
       "ahmedabad:TUVER",
       "ahmedabad:VALOR",
-      "ahmedabad:VATANA"
+      "ahmedabad:VATANA",
+      "deesa:castar",
+      "deesa:chola",
+      "deesa:rajka bajari"
     ]
   }
 }
