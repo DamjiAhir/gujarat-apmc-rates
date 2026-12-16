@@ -1,91 +1,91 @@
 {
-  "last_run_iso": "2026-12-16T02:49:24Z",
-  "last_run_label": "16/12/2026 • 08:19 AM",
+  "last_run_iso": "2026-12-16T04:29:53Z",
+  "last_run_label": "16/12/2026 • 09:59 AM",
   "agmarknet_enabled": true,
   "active_crops": 81,
   "total_crop_yard_rows": 1336,
-  "payload_bytes": 231226,
+  "payload_bytes": 231228,
   "sources": {
     "agmarknet": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 1356,
+      "status": "ok",
+      "rows": 11,
+      "ms": 1393,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T02:49:24Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "last_ok_iso": "2026-12-16T04:29:53Z",
+      "last_run_iso": "2026-12-16T04:29:53Z"
     },
     "rajkotGrain": {
-      "status": "error",
-      "error_code": "timeout",
-      "error_message": "The operation was aborted due to timeout [23]",
+      "status": "empty",
       "rows": 0,
-      "consecutive_failures": 1,
-      "last_ok_iso": "2026-12-15T23:56:19Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "ms": 1500,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-16T04:29:53Z",
+      "last_run_iso": "2026-12-16T04:29:53Z"
     },
     "rajkotVeg": {
       "status": "empty",
       "rows": 0,
-      "ms": 1584,
+      "ms": 1622,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T02:49:24Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "last_ok_iso": "2026-12-16T04:29:53Z",
+      "last_run_iso": "2026-12-16T04:29:53Z"
     },
     "gondal": {
       "status": "empty",
       "rows": 0,
-      "ms": 2104,
+      "ms": 2108,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T02:49:24Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "last_ok_iso": "2026-12-16T04:29:53Z",
+      "last_run_iso": "2026-12-16T04:29:53Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 3711,
+      "ms": 3917,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T02:49:24Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "last_ok_iso": "2026-12-16T04:29:53Z",
+      "last_run_iso": "2026-12-16T04:29:53Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 7,
-      "ms": 1699,
+      "ms": 1459,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T02:49:24Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "last_ok_iso": "2026-12-16T04:29:53Z",
+      "last_run_iso": "2026-12-16T04:29:53Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 1279,
+      "ms": 1126,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T02:49:24Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "last_ok_iso": "2026-12-16T04:29:53Z",
+      "last_run_iso": "2026-12-16T04:29:53Z"
     },
     "deesa": {
-      "status": "ok",
-      "rows": 31,
-      "ms": 2509,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "Timeout after 20000ms [ETIMEDOUT]",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-16T02:49:24Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "last_run_iso": "2026-12-16T04:29:53Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 32,
-      "ms": 1346,
+      "ms": 1170,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-16T02:49:24Z",
-      "last_run_iso": "2026-12-16T02:49:24Z"
+      "last_ok_iso": "2026-12-16T04:29:53Z",
+      "last_run_iso": "2026-12-16T04:29:53Z"
     }
   },
   "unmapped": {
@@ -119,9 +119,7 @@
       "ahmedabad:TANDALJO",
       "ahmedabad:TUVER",
       "ahmedabad:VALOR",
-      "ahmedabad:VATANA",
-      "deesa:castar",
-      "deesa:rajka bajari"
+      "ahmedabad:VATANA"
     ]
   }
 }
