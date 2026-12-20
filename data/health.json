@@ -1,6 +1,6 @@
 {
-  "last_run_iso": "2026-12-20T15:24:49Z",
-  "last_run_label": "20/12/2026 • 08:54 PM",
+  "last_run_iso": "2026-12-20T16:52:08Z",
+  "last_run_label": "20/12/2026 • 10:22 PM",
   "agmarknet_enabled": true,
   "active_crops": 81,
   "total_crop_yard_rows": 1326,
@@ -9,83 +9,83 @@
     "agmarknet": {
       "status": "ok",
       "rows": 59,
-      "ms": 1366,
+      "ms": 1540,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T15:24:49Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
+      "last_ok_iso": "2026-12-20T16:52:08Z",
+      "last_run_iso": "2026-12-20T16:52:08Z"
     },
     "rajkotGrain": {
-      "status": "empty",
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "The operation was aborted due to timeout [23]",
       "rows": 0,
-      "ms": 1505,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-20T15:24:49Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
+      "last_run_iso": "2026-12-20T16:52:08Z"
     },
     "rajkotVeg": {
       "status": "empty",
       "rows": 0,
-      "ms": 1502,
+      "ms": 1560,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T15:24:49Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
+      "last_ok_iso": "2026-12-20T16:52:08Z",
+      "last_run_iso": "2026-12-20T16:52:08Z"
     },
     "gondal": {
       "status": "ok",
       "rows": 28,
-      "ms": 2050,
+      "ms": 2515,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T15:24:49Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
+      "last_ok_iso": "2026-12-20T16:52:08Z",
+      "last_run_iso": "2026-12-20T16:52:08Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 2961,
+      "ms": 3606,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T15:24:49Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
+      "last_ok_iso": "2026-12-20T16:52:08Z",
+      "last_run_iso": "2026-12-20T16:52:08Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1492,
+      "ms": 1841,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T15:24:49Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
+      "last_ok_iso": "2026-12-20T16:52:08Z",
+      "last_run_iso": "2026-12-20T16:52:08Z"
     },
     "amreli": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 997,
+      "status": "ok",
+      "rows": 22,
+      "ms": 1344,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T15:24:49Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
+      "last_ok_iso": "2026-12-20T16:52:08Z",
+      "last_run_iso": "2026-12-20T16:52:08Z"
     },
     "deesa": {
-      "status": "ok",
-      "rows": 27,
-      "ms": 2464,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T15:24:49Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
-    },
-    "ahmedabad": {
       "status": "error",
-      "error_code": "http_error",
-      "error_message": "HTTP 409",
+      "error_code": "timeout",
+      "error_message": "Timeout after 20000ms [ETIMEDOUT]",
       "rows": 0,
       "consecutive_failures": 1,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T15:24:49Z"
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T16:52:08Z"
+    },
+    "ahmedabad": {
+      "status": "empty",
+      "rows": 0,
+      "ms": 2016,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-20T16:52:08Z",
+      "last_run_iso": "2026-12-20T16:52:08Z"
     }
   },
   "unmapped": {
@@ -94,7 +94,6 @@
     "commodities": [
       "Moath Dal",
       "Pegeon Pea(Arhar Fali)",
-      "deesa:rajka bajari",
       "gondal:કાચા પોપૈયા",
       "gondal:કોથમીર પુરા",
       "gondal:ગલકા",
