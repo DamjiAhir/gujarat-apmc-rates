@@ -1,6 +1,6 @@
 {
-  "last_run_iso": "2026-12-20T09:49:21Z",
-  "last_run_label": "20/12/2026 • 03:19 PM",
+  "last_run_iso": "2026-12-20T13:03:20Z",
+  "last_run_label": "20/12/2026 • 06:33 PM",
   "agmarknet_enabled": true,
   "active_crops": 81,
   "total_crop_yard_rows": 1326,
@@ -8,84 +8,84 @@
   "sources": {
     "agmarknet": {
       "status": "ok",
-      "rows": 40,
-      "ms": 1786,
+      "rows": 59,
+      "ms": 1840,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     },
     "rajkotGrain": {
       "status": "empty",
       "rows": 0,
-      "ms": 1761,
+      "ms": 1595,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     },
     "rajkotVeg": {
       "status": "empty",
       "rows": 0,
-      "ms": 1766,
+      "ms": 1591,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     },
     "gondal": {
       "status": "ok",
       "rows": 28,
-      "ms": 2257,
+      "ms": 2281,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 3319,
+      "ms": 3757,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1901,
+      "ms": 1738,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 1407,
+      "ms": 1352,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     },
     "deesa": {
       "status": "ok",
       "rows": 27,
-      "ms": 2528,
+      "ms": 2486,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     },
     "ahmedabad": {
       "status": "empty",
       "rows": 0,
-      "ms": 2079,
+      "ms": 1502,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T09:49:21Z",
-      "last_run_iso": "2026-12-20T09:49:21Z"
+      "last_ok_iso": "2026-12-20T13:03:20Z",
+      "last_run_iso": "2026-12-20T13:03:20Z"
     }
   },
   "unmapped": {
@@ -93,6 +93,7 @@
     "yards": [],
     "commodities": [
       "Moath Dal",
+      "Pegeon Pea(Arhar Fali)",
       "deesa:rajka bajari",
       "gondal:કાચા પોપૈયા",
       "gondal:કોથમીર પુરા",
