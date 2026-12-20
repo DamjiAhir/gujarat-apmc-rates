@@ -1,6 +1,6 @@
 {
-  "last_run_iso": "2026-12-20T13:03:20Z",
-  "last_run_label": "20/12/2026 • 06:33 PM",
+  "last_run_iso": "2026-12-20T15:24:49Z",
+  "last_run_label": "20/12/2026 • 08:54 PM",
   "agmarknet_enabled": true,
   "active_crops": 81,
   "total_crop_yard_rows": 1326,
@@ -9,83 +9,83 @@
     "agmarknet": {
       "status": "ok",
       "rows": 59,
-      "ms": 1840,
+      "ms": 1366,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T15:24:49Z"
     },
     "rajkotGrain": {
       "status": "empty",
       "rows": 0,
-      "ms": 1595,
+      "ms": 1505,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T15:24:49Z"
     },
     "rajkotVeg": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 1591,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
-    },
-    "gondal": {
-      "status": "ok",
-      "rows": 28,
-      "ms": 2281,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
-    },
-    "junagadh": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 3757,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
-    },
-    "unjha": {
-      "status": "ok",
-      "rows": 6,
-      "ms": 1738,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
-    },
-    "amreli": {
-      "status": "ok",
-      "rows": 22,
-      "ms": 1352,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
-    },
-    "deesa": {
-      "status": "ok",
-      "rows": 27,
-      "ms": 2486,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
-    },
-    "ahmedabad": {
       "status": "empty",
       "rows": 0,
       "ms": 1502,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T15:24:49Z"
+    },
+    "gondal": {
+      "status": "ok",
+      "rows": 28,
+      "ms": 2050,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T15:24:49Z"
+    },
+    "junagadh": {
+      "status": "empty",
+      "rows": 0,
+      "ms": 2961,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T15:24:49Z"
+    },
+    "unjha": {
+      "status": "ok",
+      "rows": 6,
+      "ms": 1492,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T15:24:49Z"
+    },
+    "amreli": {
+      "status": "empty",
+      "rows": 0,
+      "ms": 997,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T15:24:49Z"
+    },
+    "deesa": {
+      "status": "ok",
+      "rows": 27,
+      "ms": 2464,
+      "consecutive_failures": 0,
+      "recovered_from_failures": 0,
+      "last_ok_iso": "2026-12-20T15:24:49Z",
+      "last_run_iso": "2026-12-20T15:24:49Z"
+    },
+    "ahmedabad": {
+      "status": "error",
+      "error_code": "http_error",
+      "error_message": "HTTP 409",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-20T13:03:20Z",
-      "last_run_iso": "2026-12-20T13:03:20Z"
+      "last_run_iso": "2026-12-20T15:24:49Z"
     }
   },
   "unmapped": {
