@@ -1,91 +1,91 @@
 {
-  "last_run_iso": "2026-12-20T18:08:58Z",
-  "last_run_label": "20/12/2026 • 11:38 PM",
+  "last_run_iso": "2026-12-20T19:43:49Z",
+  "last_run_label": "21/12/2026 • 01:13 AM",
   "agmarknet_enabled": true,
   "active_crops": 81,
-  "total_crop_yard_rows": 1326,
-  "payload_bytes": 229445,
+  "total_crop_yard_rows": 1314,
+  "payload_bytes": 227488,
   "sources": {
     "agmarknet": {
       "status": "ok",
       "rows": 59,
-      "ms": 1361,
+      "ms": 1418,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     },
     "rajkotGrain": {
       "status": "empty",
       "rows": 0,
-      "ms": 1564,
+      "ms": 1539,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     },
     "rajkotVeg": {
       "status": "empty",
       "rows": 0,
-      "ms": 1560,
+      "ms": 1482,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     },
     "gondal": {
-      "status": "ok",
-      "rows": 28,
-      "ms": 2113,
+      "status": "empty",
+      "rows": 0,
+      "ms": 1981,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 3669,
+      "ms": 3712,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1754,
+      "ms": 1549,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     },
     "amreli": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 1330,
+      "status": "ok",
+      "rows": 22,
+      "ms": 1188,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     },
     "deesa": {
       "status": "ok",
       "rows": 27,
-      "ms": 1453,
+      "ms": 2807,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     },
     "ahmedabad": {
       "status": "empty",
       "rows": 0,
-      "ms": 1887,
+      "ms": 1248,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-20T18:08:58Z",
-      "last_run_iso": "2026-12-20T18:08:58Z"
+      "last_ok_iso": "2026-12-20T19:43:49Z",
+      "last_run_iso": "2026-12-20T19:43:49Z"
     }
   },
   "unmapped": {
@@ -94,29 +94,7 @@
     "commodities": [
       "Moath Dal",
       "Pegeon Pea(Arhar Fali)",
-      "deesa:rajka bajari",
-      "gondal:કાચા પોપૈયા",
-      "gondal:કોથમીર પુરા",
-      "gondal:ગલકા",
-      "gondal:ઘીસોડા",
-      "gondal:ચોરા",
-      "gondal:ડુંગળી પુરા",
-      "gondal:તુવેર",
-      "gondal:પાલક પુરા",
-      "gondal:પોપૈયા",
-      "gondal:ફોદીનો પુરા",
-      "gondal:બીટ પુરા",
-      "gondal:મકાઈ ડોડા",
-      "gondal:મૂળા પુરા",
-      "gondal:મેથી પુરા",
-      "gondal:લસણ પુરા",
-      "gondal:લીમડો પુરા",
-      "gondal:વટાણા",
-      "gondal:વાલ",
-      "gondal:વાલોર",
-      "gondal:શક્કરીયા",
-      "gondal:સરગવો પુરા",
-      "gondal:સેરૉની"
+      "deesa:rajka bajari"
     ]
   }
 }
