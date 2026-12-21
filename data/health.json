@@ -1,91 +1,91 @@
 {
-  "last_run_iso": "2026-12-21T21:56:38Z",
-  "last_run_label": "22/12/2026 • 03:26 AM",
+  "last_run_iso": "2026-12-21T22:48:34Z",
+  "last_run_label": "22/12/2026 • 04:18 AM",
   "agmarknet_enabled": true,
   "active_crops": 81,
-  "total_crop_yard_rows": 1334,
-  "payload_bytes": 230727,
+  "total_crop_yard_rows": 1333,
+  "payload_bytes": 230560,
   "sources": {
     "agmarknet": {
       "status": "ok",
-      "rows": 926,
-      "ms": 4498,
+      "rows": 928,
+      "ms": 4150,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_ok_iso": "2026-12-21T22:48:34Z",
+      "last_run_iso": "2026-12-21T22:48:34Z"
     },
     "rajkotGrain": {
-      "status": "empty",
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "The operation was aborted due to timeout [23]",
       "rows": 0,
-      "ms": 1489,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_run_iso": "2026-12-21T22:48:34Z"
     },
     "rajkotVeg": {
       "status": "empty",
       "rows": 0,
-      "ms": 1514,
+      "ms": 1850,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_ok_iso": "2026-12-21T22:48:34Z",
+      "last_run_iso": "2026-12-21T22:48:34Z"
     },
     "gondal": {
       "status": "empty",
       "rows": 0,
-      "ms": 1961,
+      "ms": 2086,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_ok_iso": "2026-12-21T22:48:34Z",
+      "last_run_iso": "2026-12-21T22:48:34Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 3492,
+      "ms": 3757,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_ok_iso": "2026-12-21T22:48:34Z",
+      "last_run_iso": "2026-12-21T22:48:34Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1564,
+      "ms": 1866,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_ok_iso": "2026-12-21T22:48:34Z",
+      "last_run_iso": "2026-12-21T22:48:34Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 1272,
+      "ms": 1389,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_ok_iso": "2026-12-21T22:48:34Z",
+      "last_run_iso": "2026-12-21T22:48:34Z"
     },
     "deesa": {
-      "status": "ok",
-      "rows": 27,
-      "ms": 2685,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "Timeout after 20000ms [ETIMEDOUT]",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_run_iso": "2026-12-21T22:48:34Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 30,
-      "ms": 1848,
+      "ms": 2083,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-21T21:56:38Z",
-      "last_run_iso": "2026-12-21T21:56:38Z"
+      "last_ok_iso": "2026-12-21T22:48:34Z",
+      "last_run_iso": "2026-12-21T22:48:34Z"
     }
   },
   "unmapped": {
@@ -160,8 +160,7 @@
       "ahmedabad:TANDALJO",
       "ahmedabad:TUVER",
       "ahmedabad:VALOR",
-      "ahmedabad:VATANA",
-      "deesa:rajka bajari"
+      "ahmedabad:VATANA"
     ]
   }
 }
