@@ -1,91 +1,91 @@
 {
-  "last_run_iso": "2026-12-22T14:49:00Z",
-  "last_run_label": "22/12/2026 • 08:19 PM",
+  "last_run_iso": "2026-12-22T17:06:47Z",
+  "last_run_label": "22/12/2026 • 10:36 PM",
   "agmarknet_enabled": true,
   "active_crops": 81,
-  "total_crop_yard_rows": 1351,
-  "payload_bytes": 233594,
+  "total_crop_yard_rows": 1348,
+  "payload_bytes": 232970,
   "sources": {
     "agmarknet": {
       "status": "ok",
       "rows": 779,
-      "ms": 4645,
+      "ms": 3128,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_ok_iso": "2026-12-22T17:06:47Z",
+      "last_run_iso": "2026-12-22T17:06:47Z"
     },
     "rajkotGrain": {
-      "status": "ok",
-      "rows": 36,
-      "ms": 1583,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "fetch failed [UND_ERR_CONNECT_TIMEOUT] Connect Timeout Error (attempted address: erp.apmcrajkot.com:443, timeout: 10000ms)",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_run_iso": "2026-12-22T17:06:47Z"
     },
     "rajkotVeg": {
-      "status": "ok",
-      "rows": 23,
-      "ms": 1592,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "fetch failed [UND_ERR_CONNECT_TIMEOUT] Connect Timeout Error (attempted address: erp.apmcrajkot.com:443, timeout: 10000ms)",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_run_iso": "2026-12-22T17:06:47Z"
     },
     "gondal": {
-      "status": "ok",
-      "rows": 60,
-      "ms": 2375,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "fetch failed [UND_ERR_CONNECT_TIMEOUT] Connect Timeout Error (attempted address: apmcgondal.scmsolution.in:443, timeout: 10000ms)",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_run_iso": "2026-12-22T17:06:47Z"
     },
     "junagadh": {
-      "status": "ok",
-      "rows": 45,
-      "ms": 4058,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "fetch failed [UND_ERR_CONNECT_TIMEOUT] Connect Timeout Error (attempted address: apmcjunagadh.org:443, timeout: 10000ms)",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_run_iso": "2026-12-22T17:06:47Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 7,
-      "ms": 1937,
+      "ms": 1573,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_ok_iso": "2026-12-22T17:06:47Z",
+      "last_run_iso": "2026-12-22T17:06:47Z"
     },
     "amreli": {
-      "status": "ok",
-      "rows": 22,
-      "ms": 1382,
+      "status": "empty",
+      "rows": 0,
+      "ms": 1041,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_ok_iso": "2026-12-22T17:06:47Z",
+      "last_run_iso": "2026-12-22T17:06:47Z"
     },
     "deesa": {
       "status": "ok",
       "rows": 29,
-      "ms": 1355,
+      "ms": 2521,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_ok_iso": "2026-12-22T17:06:47Z",
+      "last_run_iso": "2026-12-22T17:06:47Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 33,
-      "ms": 2076,
+      "ms": 1603,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-22T14:49:00Z",
-      "last_run_iso": "2026-12-22T14:49:00Z"
+      "last_ok_iso": "2026-12-22T17:06:47Z",
+      "last_run_iso": "2026-12-22T17:06:47Z"
     }
   },
   "unmapped": {
@@ -155,32 +155,7 @@
       "ahmedabad:TUVER",
       "ahmedabad:VALOR",
       "ahmedabad:VATANA",
-      "deesa:rajka bajari",
-      "gondal:parvar",
-      "gondal:આબલી",
-      "gondal:આલુચા",
-      "gondal:કાચા કેળા",
-      "gondal:કાચા પોપૈયા",
-      "gondal:કીવી",
-      "gondal:કેરી કાચી",
-      "gondal:કોથમીર પુરા",
-      "gondal:ગલકા",
-      "gondal:ગોગળી",
-      "gondal:ઘીસોડા",
-      "gondal:ચેરી",
-      "gondal:ચોરા",
-      "gondal:ડુંગળી પુરા",
-      "gondal:તાંજરીયા પુરા",
-      "gondal:તુવેર",
-      "gondal:પાલક પુરા",
-      "gondal:પોપૈયા",
-      "gondal:ફોદીનો પુરા",
-      "gondal:બીટ પુરા",
-      "gondal:મકાઈ ડોડા",
-      "gondal:મૂળા પુરા",
-      "gondal:મેથી પુરા",
-      "gondal:લસણ પુરા",
-      "gondal:લિચી"
+      "deesa:rajka bajari"
     ]
   }
 }
