@@ -1,6 +1,6 @@
 {
-  "last_run_iso": "2026-12-23T14:40:14Z",
-  "last_run_label": "23/12/2026 • 08:10 PM",
+  "last_run_iso": "2026-12-23T16:49:53Z",
+  "last_run_label": "23/12/2026 • 10:19 PM",
   "agmarknet_enabled": true,
   "active_crops": 81,
   "total_crop_yard_rows": 1346,
@@ -8,84 +8,84 @@
   "sources": {
     "agmarknet": {
       "status": "ok",
-      "rows": 647,
-      "ms": 3657,
+      "rows": 649,
+      "ms": 4116,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     },
     "rajkotGrain": {
       "status": "ok",
       "rows": 37,
-      "ms": 1705,
+      "ms": 1564,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     },
     "rajkotVeg": {
       "status": "ok",
       "rows": 23,
-      "ms": 1686,
+      "ms": 1582,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     },
     "gondal": {
       "status": "ok",
       "rows": 30,
-      "ms": 2114,
+      "ms": 2076,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     },
     "junagadh": {
       "status": "ok",
       "rows": 49,
-      "ms": 4238,
+      "ms": 4057,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1652,
+      "ms": 1531,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 1169,
+      "ms": 1183,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     },
     "deesa": {
       "status": "ok",
       "rows": 29,
-      "ms": 2678,
+      "ms": 1498,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 33,
-      "ms": 1747,
+      "ms": 1746,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T14:40:14Z",
-      "last_run_iso": "2026-12-23T14:40:14Z"
+      "last_ok_iso": "2026-12-23T16:49:53Z",
+      "last_run_iso": "2026-12-23T16:49:53Z"
     }
   },
   "unmapped": {
@@ -106,7 +106,6 @@
       "Elephant Yam(Suran)/Amorphophallus",
       "French Beans(Frasbean)",
       "Gram Raw(Chholia)",
-      "Indian Beans(Seam)",
       "Kulthi(Horse Gram)",
       "Long Melon(Kakri)",
       "Mango(Raw-Ripe)",
@@ -178,7 +177,8 @@
       "gondal:વાલોર",
       "gondal:શેરડી",
       "gondal:સરગવો પુરા",
-      "junagadh:કીવી"
+      "junagadh:કીવી",
+      "junagadh:ચીભડા"
     ]
   }
 }
