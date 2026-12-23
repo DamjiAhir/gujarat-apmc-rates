@@ -1,91 +1,91 @@
 {
-  "last_run_iso": "2026-12-23T11:02:59Z",
-  "last_run_label": "23/12/2026 • 04:32 PM",
+  "last_run_iso": "2026-12-23T14:40:14Z",
+  "last_run_label": "23/12/2026 • 08:10 PM",
   "agmarknet_enabled": true,
   "active_crops": 81,
-  "total_crop_yard_rows": 1344,
-  "payload_bytes": 232507,
+  "total_crop_yard_rows": 1346,
+  "payload_bytes": 232767,
   "sources": {
     "agmarknet": {
       "status": "ok",
-      "rows": 563,
-      "ms": 3136,
+      "rows": 647,
+      "ms": 3657,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     },
     "rajkotGrain": {
       "status": "ok",
       "rows": 37,
-      "ms": 1527,
+      "ms": 1705,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     },
     "rajkotVeg": {
       "status": "ok",
       "rows": 23,
-      "ms": 1505,
+      "ms": 1686,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     },
     "gondal": {
       "status": "ok",
       "rows": 30,
-      "ms": 2420,
+      "ms": 2114,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     },
     "junagadh": {
       "status": "ok",
       "rows": 49,
-      "ms": 4093,
+      "ms": 4238,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1472,
+      "ms": 1652,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 22,
-      "ms": 1076,
+      "ms": 1169,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     },
     "deesa": {
       "status": "ok",
       "rows": 29,
-      "ms": 1215,
+      "ms": 2678,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 33,
-      "ms": 1613,
+      "ms": 1747,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-23T11:02:59Z",
-      "last_run_iso": "2026-12-23T11:02:59Z"
+      "last_ok_iso": "2026-12-23T14:40:14Z",
+      "last_run_iso": "2026-12-23T14:40:14Z"
     }
   },
   "unmapped": {
@@ -101,6 +101,7 @@
     "commodities": [
       "Beans",
       "Beetroot",
+      "Colacasia",
       "Cowpea(Veg)",
       "Elephant Yam(Suran)/Amorphophallus",
       "French Beans(Frasbean)",
@@ -116,6 +117,7 @@
       "Onion Green",
       "Papaya(Raw)",
       "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
       "Pegeon Pea(Arhar Fali)",
       "Pointed gourd(Parval)",
       "Pumpkin",
@@ -176,9 +178,7 @@
       "gondal:વાલોર",
       "gondal:શેરડી",
       "gondal:સરગવો પુરા",
-      "junagadh:કીવી",
-      "junagadh:ચીભડા",
-      "junagadh:પપૈયા કાચા"
+      "junagadh:કીવી"
     ]
   }
 }
