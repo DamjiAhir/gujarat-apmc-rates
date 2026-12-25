@@ -13,6 +13,7 @@ import {
   resolveCropKey,
   resolveDistrictGu,
   resolveYard,
+  shouldSkipRecentSync,
 } from '../lib/normalize.mjs';
 import { decodeKanonNumber, resolveKanonCommodity } from '../parsers/amreli.mjs';
 
@@ -372,4 +373,25 @@ test('maps live Agmarknet spellings, prefix APMC yards, Black Sesame variety, an
   assert.equal(junagadhWheat.length, 1);
   assert.equal(junagadhWheat[0].date, '04/12/2026');
   assert.equal(junagadhWheat[0].max_20kg, 609);
+});
+
+test('shouldSkipRecentSync skips healthy runs within cooldown and allows stale or failed runs', () => {
+  const now = new Date('2026-12-25T06:00:00Z');
+  const healthyRecent = {
+    last_run_iso: '2026-12-25T05:35:00Z',
+    sources: { agmarknet: { status: 'ok', rows: 500 } },
+  };
+  const healthyOld = {
+    last_run_iso: '2026-12-25T04:50:00Z',
+    sources: { agmarknet: { status: 'ok', rows: 500 } },
+  };
+  const allFailedRecent = {
+    last_run_iso: '2026-12-25T05:45:00Z',
+    sources: { agmarknet: { status: 'error', rows: 0 } },
+  };
+
+  assert.equal(shouldSkipRecentSync(healthyRecent, now, 45).skip, true);
+  assert.equal(shouldSkipRecentSync(healthyOld, now, 45).skip, false);
+  assert.equal(shouldSkipRecentSync(allFailedRecent, now, 45).skip, false);
+  assert.equal(shouldSkipRecentSync(healthyRecent, now, 0).skip, false);
 });

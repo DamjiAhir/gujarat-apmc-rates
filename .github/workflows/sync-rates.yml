@@ -2,13 +2,12 @@ name: Sync Gujarat APMC Rates
 
 on:
   schedule:
-    # 6x daily IST (UTC+5:30): 9:30 AM, 12:30 PM, 3:00 PM, 5:30 PM, 7:30 PM, 9:30 PM
-    - cron: '0 4 * * *'
-    - cron: '0 7 * * *'
-    - cron: '30 9 * * *'
-    - cron: '0 12 * * *'
-    - cron: '0 14 * * *'
-    - cron: '0 16 * * *'
+    # 4x daily IST (UTC+5:30) on off-peak minutes (avoids GitHub :00 / :30 UTC cron stampede):
+    # 11:17 AM IST, 02:17 PM IST, 05:17 PM IST, 08:47 PM IST
+    - cron: '47 5 * * *'
+    - cron: '47 8 * * *'
+    - cron: '47 11 * * *'
+    - cron: '17 15 * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,6 +20,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -41,7 +41,13 @@ jobs:
         env:
           DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
           AGMARKNET_BASE_URL: ${{ secrets.AGMARKNET_BASE_URL }}
-        run: npm run sync
+          SYNC_EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$SYNC_EVENT_NAME" = "schedule" ]; then
+            node scripts/sync.mjs --skip-if-recent-mins 45
+          else
+            npm run sync
+          fi
 
       - name: Send Telegram alert on repeated failures
         env:
@@ -60,7 +66,8 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "chore(rates): sync Gujarat APMC rates"
-            git push
+            git pull --rebase --autostash origin main
+            git push origin main
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 

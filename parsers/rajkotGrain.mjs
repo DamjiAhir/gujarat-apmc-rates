@@ -8,6 +8,26 @@ import {
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36';
 
+async function fetchRajkotHtmlWithRetry(url, maxAttempts = 2) {
+  let lastErr = null;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      const res = await fetch(url, {
+        signal: AbortSignal.timeout(15000),
+        headers: { 'User-Agent': UA, 'X-Requested-With': 'XMLHttpRequest' },
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return await res.text();
+    } catch (err) {
+      lastErr = err;
+      if (attempt < maxAttempts) {
+        await new Promise((r) => setTimeout(r, 1200 * attempt));
+      }
+    }
+  }
+  throw lastErr;
+}
+
 export async function fetchRajkotErp({
   jansiType,
   sourceId,
@@ -17,13 +37,7 @@ export async function fetchRajkotErp({
   unmappedTracker,
 }) {
   const url = `https://erp.apmcrajkot.com/daily-rates-ajax-list?date=&jansi_type=${jansiType}`;
-  const res = await fetch(url, {
-    signal: AbortSignal.timeout(12000),
-    headers: { 'User-Agent': UA, 'X-Requested-With': 'XMLHttpRequest' },
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
-  const html = await res.text();
+  const html = await fetchRajkotHtmlWithRetry(url, 2);
   const $ = cheerio.load(html);
   const dateMatch = html.match(/\b\d{1,2}[-/]\d{1,2}[-/]\d{2,4}\b/);
   const rateDate = normalizeDateDDMMYYYY(dateMatch?.[0], todayStr);

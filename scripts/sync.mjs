@@ -7,6 +7,7 @@ import {
   formatFetchErrorMessage,
   formatIstTimestamp,
   mergeAndBuildPayload,
+  shouldSkipRecentSync,
 } from '../lib/normalize.mjs';
 import { fetchAgmarknet } from '../parsers/agmarknet.mjs';
 import { fetchAhmedabad } from '../parsers/ahmedabad.mjs';
@@ -57,6 +58,18 @@ async function main() {
   const freshRun = process.argv.includes('--fresh');
   const existingPayload = freshRun ? null : readJsonSafe(RATES_PATH, null);
   const existingHealth = readJsonSafe(HEALTH_PATH, { sources: {} });
+
+  const skipIdx = process.argv.indexOf('--skip-if-recent-mins');
+  const skipMins = skipIdx >= 0 ? Number(process.argv[skipIdx + 1]) : 0;
+  if (!freshRun && Number.isFinite(skipMins) && skipMins > 0) {
+    const check = shouldSkipRecentSync(existingHealth, now, skipMins);
+    if (check.skip) {
+      console.log(
+        `[sync] Skipped: last healthy sync was ${check.ageMins} min ago (${existingHealth.last_run_label}) < ${skipMins} min cooldown.`
+      );
+      return;
+    }
+  }
 
   const unmappedTracker = {
     districts: new Set(),
