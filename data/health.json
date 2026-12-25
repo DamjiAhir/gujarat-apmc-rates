@@ -1,91 +1,91 @@
 {
-  "last_run_iso": "2026-12-25T17:57:36Z",
-  "last_run_label": "25/12/2026 • 11:27 PM",
+  "last_run_iso": "2026-12-25T20:33:22Z",
+  "last_run_label": "26/12/2026 • 02:03 AM",
   "agmarknet_enabled": true,
   "active_crops": 81,
-  "total_crop_yard_rows": 1333,
-  "payload_bytes": 230355,
+  "total_crop_yard_rows": 1313,
+  "payload_bytes": 226968,
   "sources": {
     "agmarknet": {
       "status": "ok",
       "rows": 507,
-      "ms": 2135,
+      "ms": 2004,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_ok_iso": "2026-12-25T20:33:22Z",
+      "last_run_iso": "2026-12-25T20:33:22Z"
     },
     "rajkotGrain": {
-      "status": "ok",
-      "rows": 34,
-      "ms": 1464,
+      "status": "empty",
+      "rows": 0,
+      "ms": 1424,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_ok_iso": "2026-12-25T20:33:22Z",
+      "last_run_iso": "2026-12-25T20:33:22Z"
     },
     "rajkotVeg": {
-      "status": "ok",
-      "rows": 23,
-      "ms": 1536,
+      "status": "empty",
+      "rows": 0,
+      "ms": 1419,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_ok_iso": "2026-12-25T20:33:22Z",
+      "last_run_iso": "2026-12-25T20:33:22Z"
     },
     "gondal": {
-      "status": "ok",
-      "rows": 60,
-      "ms": 1956,
+      "status": "empty",
+      "rows": 0,
+      "ms": 1816,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_ok_iso": "2026-12-25T20:33:22Z",
+      "last_run_iso": "2026-12-25T20:33:22Z"
     },
     "junagadh": {
       "status": "empty",
       "rows": 0,
-      "ms": 3356,
+      "ms": 3391,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_ok_iso": "2026-12-25T20:33:22Z",
+      "last_run_iso": "2026-12-25T20:33:22Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1433,
+      "ms": 1542,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_ok_iso": "2026-12-25T20:33:22Z",
+      "last_run_iso": "2026-12-25T20:33:22Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 18,
-      "ms": 1041,
+      "ms": 1027,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_ok_iso": "2026-12-25T20:33:22Z",
+      "last_run_iso": "2026-12-25T20:33:22Z"
     },
     "deesa": {
-      "status": "ok",
-      "rows": 29,
-      "ms": 1256,
-      "consecutive_failures": 0,
-      "recovered_from_failures": 0,
+      "status": "error",
+      "error_code": "timeout",
+      "error_message": "Timeout after 20000ms [ETIMEDOUT]",
+      "rows": 0,
+      "consecutive_failures": 1,
       "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_run_iso": "2026-12-25T20:33:22Z"
     },
     "ahmedabad": {
       "status": "empty",
       "rows": 0,
-      "ms": 1630,
+      "ms": 1572,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-25T17:57:36Z",
-      "last_run_iso": "2026-12-25T17:57:36Z"
+      "last_ok_iso": "2026-12-25T20:33:22Z",
+      "last_run_iso": "2026-12-25T20:33:22Z"
     }
   },
   "unmapped": {
@@ -107,51 +107,7 @@
       "Onion Green",
       "Other Pulses",
       "Pea Pod/Pea Cod/हरी मटर",
-      "Pegeon Pea(Arhar Fali)",
-      "deesa:rajka bajari",
-      "gondal:parvar",
-      "gondal:કાચા પોપૈયા",
-      "gondal:કીવી",
-      "gondal:કેરી કાચી",
-      "gondal:કોથમીર પુરા",
-      "gondal:ગલકા",
-      "gondal:ગોગળી",
-      "gondal:ઘીસોડા",
-      "gondal:ચોરા",
-      "gondal:ડુંગળી પુરા",
-      "gondal:તાંજરીયા પુરા",
-      "gondal:તુવેર",
-      "gondal:પાલક પુરા",
-      "gondal:પોપૈયા",
-      "gondal:ફોદીનો પુરા",
-      "gondal:બીટ પુરા",
-      "gondal:મૂળા પુરા",
-      "gondal:મેથી પુરા",
-      "gondal:લસણ પુરા",
-      "gondal:લિચી",
-      "gondal:વટાણા",
-      "gondal:વાલ",
-      "gondal:વાલોર",
-      "gondal:શક્કરીયા",
-      "gondal:શેરડી",
-      "gondal:સરગવો પુરા",
-      "gondal:સુવાદાણા",
-      "rajkot:કળથી",
-      "rajkot:ગલકા",
-      "rajkot:ચણા લીલા",
-      "rajkot:ચોળાસીંગ",
-      "rajkot:ડુંગળી લીલી",
-      "rajkot:તુવેરસીંગ",
-      "rajkot:પરવર",
-      "rajkot:બીટ",
-      "rajkot:મકાઇ લીલી",
-      "rajkot:મેથી",
-      "rajkot:રજકાનું બી",
-      "rajkot:રાજમા",
-      "rajkot:વટાણા",
-      "rajkot:વાલ",
-      "rajkot:વાલોળ",
-      "rajkot:સુરણ"
+      "Pegeon Pea(Arhar Fali)"
     ]
   }
 }
