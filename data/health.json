@@ -1,98 +1,97 @@
 {
-  "last_run_iso": "2026-12-29T00:11:41Z",
-  "last_run_label": "29/12/2026 • 05:41 AM",
+  "last_run_iso": "2026-12-29T14:00:19Z",
+  "last_run_label": "29/12/2026 • 07:30 PM",
   "agmarknet_enabled": true,
   "active_crops": 81,
-  "total_crop_yard_rows": 1270,
-  "payload_bytes": 220339,
+  "total_crop_yard_rows": 1275,
+  "payload_bytes": 221263,
   "sources": {
     "agmarknet": {
       "status": "empty",
       "rows": 0,
-      "ms": 996,
+      "ms": 1857,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-29T00:11:41Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_ok_iso": "2026-12-29T14:00:19Z",
+      "last_run_iso": "2026-12-29T14:00:19Z"
     },
     "rajkotGrain": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 16751,
+      "status": "ok",
+      "rows": 38,
+      "ms": 1677,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-29T00:11:41Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_ok_iso": "2026-12-29T14:00:19Z",
+      "last_run_iso": "2026-12-29T14:00:19Z"
     },
     "rajkotVeg": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 1499,
+      "status": "ok",
+      "rows": 23,
+      "ms": 1691,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-29T00:11:41Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_ok_iso": "2026-12-29T14:00:19Z",
+      "last_run_iso": "2026-12-29T14:00:19Z"
     },
     "gondal": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 1935,
+      "status": "ok",
+      "rows": 60,
+      "ms": 2380,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-29T00:11:41Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_ok_iso": "2026-12-29T14:00:19Z",
+      "last_run_iso": "2026-12-29T14:00:19Z"
     },
     "junagadh": {
-      "status": "empty",
-      "rows": 0,
-      "ms": 3431,
+      "status": "ok",
+      "rows": 45,
+      "ms": 5837,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-29T00:11:41Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_ok_iso": "2026-12-29T14:00:19Z",
+      "last_run_iso": "2026-12-29T14:00:19Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 6,
-      "ms": 1377,
+      "ms": 2106,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-29T00:11:41Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_ok_iso": "2026-12-29T14:00:19Z",
+      "last_run_iso": "2026-12-29T14:00:19Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 21,
-      "ms": 1036,
+      "ms": 1647,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-29T00:11:41Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_ok_iso": "2026-12-29T14:00:19Z",
+      "last_run_iso": "2026-12-29T14:00:19Z"
     },
     "deesa": {
       "status": "error",
       "error_code": "timeout",
       "error_message": "Timeout after 20000ms [ETIMEDOUT]",
       "rows": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_ok_iso": "2026-12-28T21:43:07Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_run_iso": "2026-12-29T14:00:19Z"
     },
     "ahmedabad": {
       "status": "ok",
-      "rows": 32,
-      "ms": 1090,
+      "rows": 31,
+      "ms": 2306,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-29T00:11:41Z",
-      "last_run_iso": "2026-12-29T00:11:41Z"
+      "last_ok_iso": "2026-12-29T14:00:19Z",
+      "last_run_iso": "2026-12-29T14:00:19Z"
     }
   },
   "unmapped": {
     "districts": [],
     "yards": [],
     "commodities": [
-      "ahmedabad:ADVI",
       "ahmedabad:BHUTTA",
       "ahmedabad:BIT",
       "ahmedabad:CHOLI",
@@ -117,9 +116,59 @@
       "ahmedabad:SURAN",
       "ahmedabad:SUVAPALAK",
       "ahmedabad:TANDALJO",
+      "ahmedabad:TINSA",
       "ahmedabad:TUVER",
       "ahmedabad:VALOR",
-      "ahmedabad:VATANA"
+      "ahmedabad:VATANA",
+      "gondal:આલુચા",
+      "gondal:કાચા પોપૈયા",
+      "gondal:કેરી કાચી",
+      "gondal:કોથમીર પુરા",
+      "gondal:ગલકા",
+      "gondal:ગોગળી",
+      "gondal:ઘીસોડા",
+      "gondal:ચૂ્રણ",
+      "gondal:ચોરા",
+      "gondal:ડુંગળી પુરા",
+      "gondal:તાંજરીયા પુરા",
+      "gondal:તુવેર",
+      "gondal:પાલક પુરા",
+      "gondal:પોપૈયા",
+      "gondal:ફોદીનો પુરા",
+      "gondal:બીટ પુરા",
+      "gondal:મકાઈ ડોડા",
+      "gondal:મૂળા પુરા",
+      "gondal:મેથી પુરા",
+      "gondal:લસણ પુરા",
+      "gondal:વટાણા",
+      "gondal:વાલ",
+      "gondal:વાલોર",
+      "gondal:શક્કરીયા",
+      "gondal:શેરડી",
+      "gondal:સરગવો પુરા",
+      "junagadh:કાચી કેરી",
+      "junagadh:ગલકા",
+      "junagadh:ચીભડા",
+      "junagadh:પપૈયા કાચા",
+      "junagadh:લસણ સુકુ",
+      "junagadh:લીલા વટાણા",
+      "junagadh:લીલા વાલ",
+      "junagadh:વાલોળ",
+      "junagadh:શક્કરિયા",
+      "rajkot:કળથી",
+      "rajkot:ગલકા",
+      "rajkot:ચણા લીલા",
+      "rajkot:ચોળાસીંગ",
+      "rajkot:ડુંગળી લીલી",
+      "rajkot:તુવેરસીંગ",
+      "rajkot:પરવર",
+      "rajkot:બીટ",
+      "rajkot:મકાઇ લીલી",
+      "rajkot:મેથી",
+      "rajkot:વટાણા",
+      "rajkot:વાલ",
+      "rajkot:વાલોળ",
+      "rajkot:સુરણ"
     ]
   }
 }
