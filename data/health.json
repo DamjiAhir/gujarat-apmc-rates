@@ -1,6 +1,6 @@
 {
-  "last_run_iso": "2026-12-30T13:13:17Z",
-  "last_run_label": "30/12/2026 • 06:43 PM",
+  "last_run_iso": "2026-12-30T16:37:54Z",
+  "last_run_label": "30/12/2026 • 10:07 PM",
   "agmarknet_enabled": true,
   "active_crops": 80,
   "total_crop_yard_rows": 1288,
@@ -8,84 +8,84 @@
   "sources": {
     "agmarknet": {
       "status": "ok",
-      "rows": 834,
-      "ms": 3018,
+      "rows": 835,
+      "ms": 2575,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     },
     "rajkotGrain": {
       "status": "ok",
       "rows": 30,
-      "ms": 1731,
+      "ms": 1541,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     },
     "rajkotVeg": {
       "status": "ok",
       "rows": 23,
-      "ms": 1739,
+      "ms": 1548,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     },
     "gondal": {
       "status": "ok",
       "rows": 65,
-      "ms": 2412,
+      "ms": 2182,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     },
     "junagadh": {
       "status": "ok",
       "rows": 49,
-      "ms": 4364,
+      "ms": 3870,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     },
     "unjha": {
       "status": "ok",
       "rows": 8,
-      "ms": 1663,
+      "ms": 1452,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     },
     "amreli": {
       "status": "ok",
       "rows": 18,
-      "ms": 1186,
+      "ms": 1039,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     },
     "deesa": {
       "status": "ok",
       "rows": 29,
-      "ms": 2626,
+      "ms": 1339,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     },
     "ahmedabad": {
       "status": "ok",
       "rows": 31,
-      "ms": 1734,
+      "ms": 1551,
       "consecutive_failures": 0,
       "recovered_from_failures": 0,
-      "last_ok_iso": "2026-12-30T13:13:17Z",
-      "last_run_iso": "2026-12-30T13:13:17Z"
+      "last_ok_iso": "2026-12-30T16:37:54Z",
+      "last_run_iso": "2026-12-30T16:37:54Z"
     }
   },
   "unmapped": {
